@@ -1,11 +1,8 @@
 # Mes sites éducatifs
 
-Répertoire de 434 sites éducatifs classés par matière, degré (maternelle à secondaire 3) et sujet, selon le Programme de formation de l'école québécoise (PFEQ).
+Répertoire de sites éducatifs classés par cycle (préscolaire au 2e cycle du secondaire), par matière et par dossier, selon le Programme de formation de l'école québécoise (PFEQ). Un site peut être rangé dans plusieurs matières.
 
-## Utilisation
+- `index.html` : l'application.
+- `sites.json` : la liste des sites.
 
-Ouvrez `index.html` dans un navigateur, ou visitez la page publiée avec GitHub Pages.
-
-- Cherchez un site, filtrez par matière et par degré.
-- Ajoutez, modifiez ou retirez des sites : ces changements restent dans votre navigateur.
-- « Exporter mes ajouts » télécharge vos changements dans un fichier; « Importer » les recharge sur un autre ordinateur.
+Dans l'application, on cherche un site, on filtre par cycle et par matière, et on ouvre les dossiers. Les ajouts faits dans l'application restent dans le navigateur de la personne; « Exporter » et « Importer » permettent de les garder.
