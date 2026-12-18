@@ -1,6 +1,6 @@
 # Mes sites éducatifs
 
-Répertoire de 429 sites éducatifs classés par matière, degré (maternelle à secondaire 3) et sujet, selon le Programme de formation de l'école québécoise (PFEQ).
+Répertoire de 434 sites éducatifs classés par matière, degré (maternelle à secondaire 3) et sujet, selon le Programme de formation de l'école québécoise (PFEQ).
 
 ## Utilisation
 
