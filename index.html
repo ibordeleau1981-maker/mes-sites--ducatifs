@@ -119,6 +119,19 @@ const chips=(el,set,list,cb)=>{el.innerHTML=list.map(d=>`<button type="button" c
 chips($("fc"),selC,CYC,()=>{keep();render()});
 function merge(){const m=new Map(base.map(b=>[b.id,b]));for(const[id,v]of Object.entries(over)){if(v.supprime)m.delete(id);else m.set(id,{...v,id})}sites=[...m.values()].map(fix);render()}
 const dOrder=(m,a,b)=>{if(m===MAT[1]){const ia=FRD.indexOf(a),ib=FRD.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b,"fr")}if(a==="Ressources générales")return -1;if(b==="Ressources générales")return 1;return a.localeCompare(b,"fr")};
+const SORD=["Alphabet","Syllabes simples","Syllabes inverses","Syllabes complexes","Fluidité de lecture de mots","Fluidité de lecture de phrases","Fluidité de lecture de textes","Fluidité de lecture","Compréhension de lecture","Stratégies de lecture","Comprendre (sens littéral)","Interpréter (inférences)","Réagir","Apprécier","Textes et questionnaires","Épreuves et évaluations","Livres et textes à lire","Textes d'actualité"];
+const sOrd=(a,b)=>{if(a==="")return -1;if(b==="")return 1;const ia=SORD.indexOf(a),ib=SORD.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b,"fr")};
+const grid=l=>`<div class="grid">${[...new Map(l.map(s=>[s.id,s])).values()].sort((a,b)=>a.titre.localeCompare(b.titre,"fr")).map(s=>card(s,CURM)).join("")}</div>`;
+let CURM="";
+function sousHtml(subs,m,key,auto){CURM=m;
+ const t={};for(const[sd,l]of Object.entries(subs)){const[a,...r]=sd.split(" › ");const b=r.join(" › ");((t[a]??={})[b]??=[]).push(...l)}
+ const ks=Object.keys(t).sort(sOrd);
+ if(ks.length===1&&ks[0]==="")return grid(t[""][""]);
+ return ks.map(a=>{if(a==="")return grid(Object.values(t[""]).flat());
+  const kk=key+"|"+a,bs=Object.keys(t[a]).sort(sOrd),n=new Set(Object.values(t[a]).flat().map(s=>s.id)).size;
+  const body=bs.map(b=>{if(b==="")return grid(t[a][""]);const k3=kk+"|"+b;return`<details class="sous" data-k="${esc(k3)}"${auto||openSet.has(k3)?" open":""}><summary>${esc(b)} <small>${t[a][b].length}</small></summary>${grid(t[a][b])}</details>`}).join("");
+  return`<details class="sous" data-k="${esc(kk)}"${auto||openSet.has(kk)?" open":""}><summary>${esc(a)} <small>${n}</small></summary>${body}</details>`}).join("");
+}
 function render(){
  const q=norm($("q").value),fm=$("fm").value;
  const f=sites.filter(s=>(!selC.size||s.cycles.some(c=>selC.has(c)))&&(!q||norm([s.titre,s.type,s.description,...s.classements.flatMap(k=>[k.matiere,k.dossier,k.sous])].join(" ")).includes(q)));
@@ -130,8 +143,8 @@ function render(){
  if(!mats.length){$("list").innerHTML='<p class="note">Aucun site ne correspond à ces filtres.</p>';return}
  const auto=!!q;
  $("list").innerHTML=mats.map(m=>{const ds=tree[m];const n=new Set(Object.values(ds).flatMap(o=>Object.values(o).flat()).map(s=>s.id)).size;
-  return `<h2>${esc(m)}<small>${n} site${n>1?"s":""}</small></h2>`+Object.keys(ds).sort((a,b)=>dOrder(m,a,b)).map(d=>{const subs=ds[d];const key=m+"|"+d;const all=new Set(Object.values(subs).flat().map(s=>s.id)).size;const ks=Object.keys(subs).sort((a,b)=>a===""?-1:b===""?1:a.localeCompare(b,"fr"));
-   const inner=ks.map(sd=>{const g=`<div class="grid">${subs[sd].sort((a,b)=>a.titre.localeCompare(b.titre,"fr")).map(s=>card(s,m)).join("")}</div>`;return sd&&ks.length>1?`<details class="sous" open><summary>${esc(sd)} <small>${subs[sd].length}</small></summary>${g}</details>`:(sd?`<h3 class="meta">${esc(sd)}</h3>`:"")+g}).join("");
+  return `<h2>${esc(m)}<small>${n} site${n>1?"s":""}</small></h2>`+Object.keys(ds).sort((a,b)=>dOrder(m,a,b)).map(d=>{const subs=ds[d];const key=m+"|"+d;const all=new Set(Object.values(subs).flat().map(s=>s.id)).size;
+   const inner=sousHtml(subs,m,key,auto);
    return `<details class="dos" data-k="${esc(key)}"${auto||openSet.has(key)?" open":""}><summary>${esc(d)} <small>${all}</small></summary><div>${inner}</div></details>`}).join("")}).join("");
 }
 function card(s,m){
@@ -144,11 +157,11 @@ function card(s,m){
  <div class="acts"><button class="sec" type="button" data-e="${esc(s.id)}">Modifier</button><button class="sec" type="button" data-x="${esc(s.id)}">Retirer</button></div></article>`;
 }
 $("q").oninput=render;$("fm").onchange=()=>{keep();render()};
-$("list").addEventListener("toggle",e=>{const d=e.target;if(!d.classList||!d.classList.contains("dos")||$("q").value)return;d.open?openSet.add(d.dataset.k):openSet.delete(d.dataset.k);keep()},true);
+$("list").addEventListener("toggle",e=>{const d=e.target;if(!d.classList||!(d.classList.contains("dos")||d.classList.contains("sous"))||$("q").value)return;d.open?openSet.add(d.dataset.k):openSet.delete(d.dataset.k);keep()},true);
 function today(){const t=new Date();return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`}
 function dossiersOf(m){const s=new Set(m===MAT[1]?FRD:[]);sites.forEach(x=>x.classements.forEach(k=>{if(k.matiere===m&&k.dossier)s.add(k.dossier)}));return[...s]}
-function clRow(k){const r=document.createElement("div");r.className="cl";r.innerHTML=`<select aria-label="Matière">${MAT.map(m=>`<option${m===k.matiere?" selected":""}>${esc(m)}</option>`).join("")}</select><input aria-label="Dossier" placeholder="Dossier" list="dl_d" value="${esc(k.dossier||"")}"><input aria-label="Sous-dossier" placeholder="Sous-dossier (facultatif)" value="${esc(k.sous||"")}"><button type="button" class="sec" aria-label="Retirer cette matière">✕</button>`;
- const sel=r.querySelector("select"),inp=r.querySelectorAll("input")[0];const upd=()=>{$("dl_d").innerHTML=dossiersOf(sel.value).map(d=>`<option value="${esc(d)}">`).join("")};sel.onchange=upd;inp.onfocus=upd;r.querySelector("button").onclick=()=>{if($("e_cl").children.length>1)r.remove()};return r}
+function clRow(k){const r=document.createElement("div");r.className="cl";r.innerHTML=`<select aria-label="Matière">${MAT.map(m=>`<option${m===k.matiere?" selected":""}>${esc(m)}</option>`).join("")}</select><input aria-label="Dossier" placeholder="Dossier" list="dl_d" value="${esc(k.dossier||"")}"><input aria-label="Sous-dossier" list="dl_s" placeholder="Sous-dossier (facultatif, › pour un 3e niveau)" value="${esc(k.sous||"")}"><button type="button" class="sec" aria-label="Retirer cette matière">✕</button>`;
+ const sel=r.querySelector("select"),inp=r.querySelectorAll("input")[0];const upd=()=>{$("dl_d").innerHTML=dossiersOf(sel.value).map(d=>`<option value="${esc(d)}">`).join("")};sel.onchange=upd;inp.onfocus=upd;r.querySelectorAll("input")[1].onfocus=()=>{const x=new Set(SORD);sites.forEach(o=>o.classements.forEach(k=>{if(k.sous)x.add(k.sous)}));$("dl_s").innerHTML=[...x].map(d=>`<option value="${esc(d)}">`).join("")};r.querySelector("button").onclick=()=>{if($("e_cl").children.length>1)r.remove()};return r}
 $("addcl").onclick=()=>$("e_cl").append(clRow({matiere:$("fm").value||MAT[1],dossier:"",sous:""}));
 function open(s){editId=s?s.id:null;$("ft").textContent=s?"Modifier le site":"Ajouter un site";$("err").textContent="";
  $("e_t").value=s?.titre||"";$("e_u").value=s?.url||"";$("e_ty").value=s?.type||"";$("e_de").value=s?.description||"";

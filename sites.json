@@ -171,7 +171,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Alphabet"
 }
 ],
 "cycles": [
@@ -189,7 +189,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Syllabes complexes"
 }
 ],
 "cycles": [
@@ -906,13 +906,13 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
+"dossier": "Écriture",
 "sous": "Lecture et écriture"
 },
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Écriture",
-"sous": "Lecture et écriture"
+"dossier": "Lecture",
+"sous": "Littérature"
 }
 ],
 "cycles": [
@@ -1063,13 +1063,13 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
+"dossier": "Écriture",
 "sous": "Lecture et écriture"
 },
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Écriture",
-"sous": "Lecture et écriture"
+"dossier": "Lecture",
+"sous": "Textes d'actualité"
 }
 ],
 "cycles": [
@@ -1087,13 +1087,13 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
+"dossier": "Écriture",
 "sous": "Lecture et écriture"
 },
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Écriture",
-"sous": "Lecture et écriture"
+"dossier": "Lecture",
+"sous": "Textes d'actualité"
 }
 ],
 "cycles": [
@@ -1112,7 +1112,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Compréhension de lecture › Stratégies de lecture"
 }
 ],
 "cycles": [
@@ -1203,13 +1203,13 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
+"dossier": "Écriture",
 "sous": "Lecture et écriture"
 },
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Écriture",
-"sous": "Lecture et écriture"
+"dossier": "Lecture",
+"sous": "Compréhension de lecture › Stratégies de lecture"
 }
 ],
 "cycles": [
@@ -1252,7 +1252,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -1274,7 +1274,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -1294,7 +1294,17 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Fluidité de lecture de mots"
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Fluidité de lecture de phrases"
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Fluidité de lecture de textes"
 }
 ],
 "cycles": [
@@ -1843,7 +1853,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -1965,14 +1975,14 @@
 "ajout": "2026-12-16",
 "classements": [
 {
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": ""
-},
-{
 "matiere": "Adaptation scolaire et besoins particuliers",
 "dossier": "Difficultés d'apprentissage",
 "sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Fluidité de lecture"
 }
 ],
 "cycles": [
@@ -2031,7 +2041,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Syllabes simples"
 }
 ],
 "cycles": [
@@ -2049,7 +2059,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Fluidité de lecture de mots"
 }
 ],
 "cycles": [
@@ -2586,7 +2596,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -2645,7 +2655,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -2665,7 +2675,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -2707,7 +2717,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -3436,7 +3446,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Fluidité de lecture de phrases"
 }
 ],
 "cycles": [
@@ -3454,7 +3464,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Compréhension de lecture › Épreuves et évaluations"
 }
 ],
 "cycles": [
@@ -3492,13 +3502,13 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
+"dossier": "Écriture",
 "sous": "Lecture et écriture"
 },
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Écriture",
-"sous": "Lecture et écriture"
+"dossier": "Lecture",
+"sous": "Compréhension de lecture › Stratégies de lecture"
 }
 ],
 "cycles": [
@@ -3535,7 +3545,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Compréhension de lecture › Épreuves et évaluations"
 }
 ],
 "cycles": [
@@ -3737,7 +3747,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -4124,7 +4134,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Syllabes complexes"
 }
 ],
 "cycles": [
@@ -4422,7 +4432,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -5418,7 +5428,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Compréhension de lecture › Stratégies de lecture"
 }
 ],
 "cycles": [
@@ -5458,7 +5468,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Compréhension de lecture › Textes et questionnaires"
 }
 ],
 "cycles": [
@@ -5983,7 +5993,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Compréhension de lecture › Textes et questionnaires"
 }
 ],
 "cycles": [
@@ -6273,7 +6283,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Compréhension de lecture"
 }
 ],
 "cycles": [
@@ -7019,7 +7029,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Fluidité de lecture de phrases"
 }
 ],
 "cycles": [
@@ -8498,7 +8508,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Compréhension de lecture › Textes et questionnaires"
 }
 ],
 "cycles": [
@@ -8680,7 +8690,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": ""
+"sous": "Livres et textes à lire"
 }
 ],
 "cycles": [
@@ -8740,14 +8750,14 @@
 "ajout": "2026-12-18",
 "classements": [
 {
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": ""
-},
-{
 "matiere": "Culture et citoyenneté québécoise",
 "dossier": "Éducation aux médias",
 "sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Textes d'actualité"
 }
 ],
 "cycles": [
