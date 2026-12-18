@@ -67,13 +67,30 @@ legend{font-weight:700;font-size:14px;padding:0 4px}
 @media(max-width:600px){.cl{grid-template-columns:1fr 1fr}.cl select{grid-column:1/-1}}
 .err{color:var(--red);font-weight:700;min-height:1em;margin:0}
 .tools{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.how{display:none}
+body.parent .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:18px 0 4px}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.how b{display:flex;align-items:center;gap:8px;font:800 18px/1.2 "Baloo 2"}
+.how b i{font-style:normal;background:var(--red);color:#fff;border-radius:999px;width:28px;height:28px;display:inline-grid;place-items:center;font-size:15px;flex:none}
+.how p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+h2.mat{display:flex;align-items:center;gap:10px;border-left:8px solid var(--mc,var(--blue));padding:6px 0 6px 12px;border-radius:4px}
+h2.mat .ic{font-size:28px;line-height:1}
+details.dos{border-left:5px solid var(--mc,var(--line))}
+details.dos.perso{background:color-mix(in srgb,var(--hl) 16%,var(--bg));border-color:color-mix(in srgb,var(--hl) 70%,var(--line))}
+details.dos.perso>summary::after{content:"Sur cet appareil seulement";font:600 13px Nunito;color:var(--soft);margin-left:auto}
+.mine{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#8a5a00;background:#ffe9a8;border-radius:6px;padding:2px 8px;align-self:flex-start}
+body.parent header{background:linear-gradient(120deg,#1d3a8a,#2b4fb3 60%,#3a64cf)}
+body.parent .kicker{display:inline-block;background:var(--hl);color:#13203f;font-weight:800;border-radius:999px;padding:2px 12px;font-size:14px;margin-bottom:8px}
+.kicker{display:none}
+#e_mw{display:none}body.parent #e_mw{display:grid}body.parent .adm{display:none}
 @media(prefers-reduced-motion:reduce){details.dos>summary::before{transition:none}}
 </style>
 </head>
 <body>
 <header><div class="w">
-<h1>Mes sites éducatifs</h1>
-<p>Classés par cycle, par matière et par dossier, du préscolaire au 2e cycle du secondaire (PFEQ). Un site peut être rangé dans plusieurs matières.</p>
+<span class="kicker">Pour les parents-éducateurs</span>
+<h1 id="h1">Mes sites éducatifs</h1>
+<p id="sub">Classés par cycle, par matière et par dossier, du préscolaire au 2e cycle du secondaire (PFEQ). Un site peut être rangé dans plusieurs matières.</p>
 <div class="stats" id="stats"></div>
 </div></header>
 <div class="bar"><div class="w">
@@ -83,20 +100,26 @@ legend{font-weight:700;font-size:14px;padding:0 4px}
 <button class="pri" id="add" type="button">+ Ajouter un site</button>
 <div class="tools" id="tools"></div>
 </div>
-<div class="chips" id="fc" role="group" aria-label="Cycle"></div>
+<div class="flab">Cycle :</div><div class="chips" style="margin-top:2px" id="fc" role="group" aria-label="Cycle"></div>
 <div class="flab">Ce qu’on y trouve :</div><div class="chips" id="fk" role="group" aria-label="Ce qu’on y trouve"></div>
 </div></div>
-<main class="w" id="list"><p class="note">Chargement des sites…</p></main>
+<main class="w"><section class="how" aria-label="Comment utiliser">
+<div><b><i>1</i>Choisissez le cycle</b><p>Cliquez sur le cycle de votre enfant pour ne garder que les sites qui lui conviennent.</p></div>
+<div><b><i>2</i>Ouvrez une matière</b><p>Chaque matière a ses dossiers et sous-dossiers, classés selon le programme québécois.</p></div>
+<div><b><i>3</i>Filtrez par contenu</b><p>Vidéos, jeux, exercices en ligne, PDF… choisissez ce que vous cherchez.</p></div>
+<div><b><i>4</i>Ajoutez vos sites</b><p>Vos sites vont dans « Mes sites personnels » de chaque matière. Ils restent sur votre appareil seulement.</p></div>
+</section><div id="list"><p class="note">Chargement des sites…</p></div></main>
 
 <dialog id="dlg"><form class="f" id="frm">
 <h2 id="ft">Ajouter un site</h2>
 <label>Titre<input id="e_t" required></label>
 <label>Adresse (https://…)<input id="e_u" type="url" required></label>
-<label>Type de ressource<input id="e_ty" placeholder="Exercices interactifs, fiche PDF, vidéo…"></label>
+<label class="adm">Type de ressource<input id="e_ty" placeholder="Exercices interactifs, fiche PDF, vidéo…"></label>
 <fieldset><legend>Cycles</legend><div class="chips" id="e_c"></div></fieldset>
 <fieldset><legend>Ce qu’on y trouve (plusieurs choix possibles)</legend><div class="chips" id="e_k"></div></fieldset>
-<fieldset><legend>Matières et dossiers (un site peut en avoir plusieurs)</legend><div id="e_cl"></div><button class="sec" type="button" id="addcl">+ Ajouter une matière</button></fieldset>
-<label>Description et utilisation<textarea id="e_de"></textarea></label>
+<fieldset id="e_mw"><legend>Matières (un site peut en avoir plusieurs)</legend><div class="chips" id="e_m"></div></fieldset>
+<fieldset class="adm"><legend>Matières et dossiers (un site peut en avoir plusieurs)</legend><div id="e_cl"></div><button class="sec" type="button" id="addcl">+ Ajouter une matière</button></fieldset>
+<label>Note (facultatif)<textarea id="e_de"></textarea></label>
 <p class="err" id="err"></p>
 <div class="row"><button class="pri" id="save" type="submit">Enregistrer</button><button class="sec" type="button" id="cancel">Annuler</button></div>
 </form></dialog>
@@ -113,10 +136,13 @@ const KIN=["Vidéos","Audios","Exercices interactifs ou en ligne","Jeux en ligne
 const CYS={"Préscolaire":"Préscolaire","1er cycle du primaire":"1er cycle prim.","2e cycle du primaire":"2e cycle prim.","3e cycle du primaire":"3e cycle prim.","1er cycle du secondaire":"1er cycle sec.","2e cycle du secondaire":"2e cycle sec."};
 const OLD={"Maternelle":0,"1re":1,"2e":1,"3e":2,"4e":2,"5e":3,"6e":3,"Sec. 1":4,"Sec. 2":4,"Sec. 3":5};
 const $=i=>document.getElementById(i);
+const ADMIN=!!(window.claude&&window.claude.use);
+const PERSO="Mes sites personnels";
+const ICON={"Éducation préscolaire":["🧸","#f4a261"],"Français, langue d'enseignement":["📖","#e63946"],"Anglais, langue seconde":["🗣️","#2a9d8f"],"Mathématique":["🔢","#3a64cf"],"Science et technologie":["🔬","#2e8b57"],"Univers social (primaire)":["🗺️","#c77d2e"],"Géographie (secondaire)":["🌎","#1f8a9e"],"Histoire (secondaire)":["🏛️","#8d5a3b"],"Culture et citoyenneté québécoise":["🤝","#9b5de5"],"Arts":["🎨","#e76f51"],"Éducation physique et à la santé":["⚽","#43aa8b"],"Adaptation scolaire et besoins particuliers":["🧩","#577590"],"Ressources multidisciplinaires":["🎒","#6c757d"],"Outils et formation pour l'enseignant":["🧰","#495057"],"Programmes d'éducation à domicile":["🏡","#b5838d"],"Autre":["📌","#6c757d"]};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
 const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-let base=[],over={},sites=[],store=null,editId=null,selC=new Set(),selK=new Set(),formK=new Set(),formC=new Set(),openSet=new Set();
+let base=[],over={},perso={},formM=new Set(),sites=[],store=null,editId=null,selC=new Set(),selK=new Set(),formK=new Set(),formC=new Set(),openSet=new Set();
 try{const s=JSON.parse(localStorage.getItem("mes-sites-filtres")||"{}");if(s.c)selC=new Set(s.c);if(s.k)selK=new Set(s.k);if(s.o)openSet=new Set(s.o)}catch(e){}
 const keep=()=>{try{localStorage.setItem("mes-sites-filtres",JSON.stringify({c:[...selC],k:[...selK],m:$("fm").value,o:[...openSet]}))}catch(e){}};
 $("fm").innerHTML='<option value="">Toutes les matières</option>'+MAT.map(m=>`<option>${esc(m)}</option>`).join("");
@@ -125,8 +151,8 @@ function fix(x){if(x.classements)return x;const cl=[{matiere:x.matiere||"Autre",
 const chips=(el,set,list,cb)=>{el.innerHTML=list.map(d=>`<button type="button" class="chip" data-d="${esc(d)}" aria-pressed="${set.has(d)}">${esc(d)}</button>`).join("");el.onclick=e=>{const b=e.target.closest("[data-d]");if(!b)return;const d=b.dataset.d;set.has(d)?set.delete(d):set.add(d);b.setAttribute("aria-pressed",set.has(d));cb&&cb()}};
 chips($("fc"),selC,CYC,()=>{keep();render()});
 chips($("fk"),selK,KIN,()=>{keep();render()});
-function merge(){const m=new Map(base.map(b=>[b.id,b]));for(const[id,v]of Object.entries(over)){if(v.supprime)m.delete(id);else m.set(id,{...v,id})}sites=[...m.values()].map(fix);render()}
-const dOrder=(m,a,b)=>{const L=DORD[m];if(L){const ia=L.indexOf(a),ib=L.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b,"fr")}if(a==="Ressources générales")return -1;if(b==="Ressources générales")return 1;return a.localeCompare(b,"fr")};
+function merge(){const m=new Map(base.map(b=>[b.id,b]));if(ADMIN){for(const[id,v]of Object.entries(over)){if(v.supprime)m.delete(id);else m.set(id,{...v,id})}}else{for(const[id,v]of Object.entries(perso))if(v&&v.titre)m.set(id,{...v,id,perso:true})}sites=[...m.values()].map(fix);render()}
+const dOrder=(m,a,b)=>{if(a===PERSO)return -1;if(b===PERSO)return 1;const L=DORD[m];if(L){const ia=L.indexOf(a),ib=L.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b,"fr")}if(a==="Ressources générales")return -1;if(b==="Ressources générales")return 1;return a.localeCompare(b,"fr")};
 const SORD=["Alphabet", "Syllabes simples", "Syllabes inverses", "Syllabes complexes", "Fluidité de lecture de mots", "Fluidité de lecture de phrases", "Fluidité de lecture de textes", "Fluidité de lecture", "Stratégies de lecture", "Vocabulaire", "Compréhension de lecture", "Compréhension explicite", "Compréhension implicite (inférences)", "Réaction", "Appréciation", "Interprétation", "Textes et questionnaires", "Épreuves et évaluations", "Types de textes", "Narratif", "Descriptif", "Explicatif", "Justificatif", "Poétique", "Argumentatif", "Textes modèles", "Littérature jeunesse et romans", "Textes d'actualité", "Recherche d'information", "Calligraphie et graphomotricité", "Orthographe d'usage et dictées", "Structure de phrases", "Écriture par type de texte", "Démarche (planifier, rédiger, réviser)", "Ponctuation", "Outils d'aide à la rédaction", "Grilles d'évaluation", "Classes de mots", "Groupes et fonctions", "Phrase de base et transformations", "Accords", "Dictionnaires et outils", "Jeux de langue", "Temps simples", "Temps composés", "Modes", "Verbes irréguliers", "Écoute", "Exposé", "Discussion et débat", "Conscience phonologique", "Nombres et numération", "Opérations", "Tables d'addition et de multiplication", "Fractions, décimaux et pourcentages", "Rapports et taux", "Vue d'ensemble", "Interroger les réalités sociales (sec. 1-2)", "Interpréter avec la méthode historique", "Construire sa conscience citoyenne (sec. 1-2)", "Caractériser une période (sec. 3-4)", "La sédentarisation (Préhistoire)", "L'émergence d'une civilisation (Mésopotamie)", "Une première expérience de démocratie (Athènes)", "La romanisation (Rome)", "La christianisation de l'Occident (Moyen Âge)", "L'essor urbain et commercial (Moyen Âge)", "Le renouvellement de la vision de l'homme (Renaissance)", "L'expansion européenne dans le monde", "Les révolutions américaine ou française", "L'industrialisation", "L'expansion du monde industriel (impérialisme)", "La reconnaissance des libertés et des droits civils", "Des origines à 1608", "1608-1760 : la société coloniale française", "1760-1791 : la Conquête et le changement d'empire", "1791-1840 : revendications et luttes nationales", "1840-1896 : la formation du régime fédéral canadien", "1896-1945 : nationalismes et autonomie du Canada", "1945-1980 : modernisation du Québec et Révolution tranquille", "1980 à nos jours : les choix de société", "La société iroquoienne vers 1500", "La société algonquienne vers 1500", "La société française en Nouvelle-France vers 1645", "La société canadienne en Nouvelle-France vers 1745", "La société canadienne vers 1820", "La société québécoise vers 1905", "La société québécoise vers 1980"];
 const sOrd=(a,b)=>{if(a==="")return -1;if(b==="")return 1;const ia=SORD.indexOf(a),ib=SORD.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b,"fr")};
 const grid=l=>`<div class="grid">${[...new Map(l.map(s=>[s.id,s])).values()].sort((a,b)=>a.titre.localeCompare(b.titre,"fr")).map(s=>card(s,CURM)).join("")}</div>`;
@@ -143,7 +169,8 @@ function sousHtml(subs,m,key,auto){CURM=m;
 function render(){
  const q=norm($("q").value),fm=$("fm").value;
  const f=sites.filter(s=>(!selC.size||s.cycles.some(c=>selC.has(c)))&&(!selK.size||(s.contenus||[]).some(c=>selK.has(c)))&&(!q||norm([s.titre,s.type,s.description,...(s.contenus||[]),...s.classements.flatMap(k=>[k.matiere,k.dossier,k.sous])].join(" ")).includes(q)));
- $("stats").innerHTML=`<div><b>${sites.length}</b><span>sites</span></div><div><b>${new Set(sites.flatMap(s=>s.classements.map(k=>k.matiere))).size}</b><span>matières</span></div><div><b>${f.length}</b><span>affichés</span></div>`;
+ const np=sites.filter(s=>s.perso).length;
+ $("stats").innerHTML=`<div><b>${sites.length-np}</b><span>sites choisis</span></div>${np?`<div><b>${np}</b><span>mes sites</span></div>`:""}<div><b>${new Set(sites.flatMap(s=>s.classements.map(k=>k.matiere))).size}</b><span>matières</span></div><div><b>${f.length}</b><span>affichés</span></div>`;
  const tree={};
  f.forEach(s=>s.classements.forEach(k=>{if(fm&&k.matiere!==fm)return;((tree[k.matiere]??={})[k.dossier||"Ressources générales"]??={});((tree[k.matiere][k.dossier||"Ressources générales"])[k.sous||""]??=[]).push(s)}));
  const mats=MAT.filter(m=>tree[m]).concat(Object.keys(tree).filter(m=>!MAT.includes(m)));
@@ -151,19 +178,20 @@ function render(){
  if(!mats.length){$("list").innerHTML='<p class="note">Aucun site ne correspond à ces filtres.</p>';return}
  const auto=!!q;
  $("list").innerHTML=mats.map(m=>{const ds=tree[m];const n=new Set(Object.values(ds).flatMap(o=>Object.values(o).flat()).map(s=>s.id)).size;
-  return `<h2>${esc(m)}<small>${n} site${n>1?"s":""}</small></h2>`+Object.keys(ds).sort((a,b)=>dOrder(m,a,b)).map(d=>{const subs=ds[d];const key=m+"|"+d;const all=new Set(Object.values(subs).flat().map(s=>s.id)).size;
+  const ic=ICON[m]||["📌","#6c757d"];
+  return `<div style="--mc:${ic[1]}"><h2 class="mat"><span class="ic" aria-hidden="true">${ic[0]}</span>${esc(m)}<small>${n} site${n>1?"s":""}</small></h2>`+Object.keys(ds).sort((a,b)=>dOrder(m,a,b)).map(d=>{const subs=ds[d];const key=m+"|"+d;const all=new Set(Object.values(subs).flat().map(s=>s.id)).size;
    const inner=sousHtml(subs,m,key,auto);
-   return `<details class="dos" data-k="${esc(key)}"${auto||openSet.has(key)?" open":""}><summary>${esc(d)} <small>${all}</small></summary><div>${inner}</div></details>`}).join("")}).join("");
+   return `<details class="dos${d===PERSO?" perso":""}" data-k="${esc(key)}"${auto||d===PERSO||openSet.has(key)?" open":""}><summary>${d===PERSO?"⭐ ":""}${esc(d)} <small>${all}</small></summary><div>${inner}</div></details>`}).join("")+"</div>"}).join("");
 }
 function card(s,m){
  const aus=[...new Set(s.classements.filter(k=>k.matiere!==m).map(k=>k.matiere))];
- return `<article class="card"><a class="t" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.titre)}</a>
+ return `<article class="card">${s.perso?'<span class="mine">Mon site</span>':""}<a class="t" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.titre)}</a>
  <div class="tags">${CYC.filter(c=>s.cycles.includes(c)).map(c=>`<span>${esc(CYS[c])}</span>`).join("")}</div>
  ${(s.contenus||[]).length?`<div class="tags kin">${KIN.filter(k=>s.contenus.includes(k)).map(k=>`<span>${esc(k)}</span>`).join("")}</div>`:""}
  ${aus.length?`<div class="tags aussi">${aus.map(a=>`<span>Aussi : ${esc(a)}</span>`).join("")}</div>`:""}
  ${s.type?`<div class="meta">${esc(s.type)}</div>`:""}
  ${s.description?`<p class="desc">${esc(s.description)}</p>`:""}
- <div class="acts"><button class="sec" type="button" data-e="${esc(s.id)}">Modifier</button><button class="sec" type="button" data-x="${esc(s.id)}">Retirer</button></div></article>`;
+ ${ADMIN||s.perso?`<div class="acts"><button class="sec" type="button" data-e="${esc(s.id)}">Modifier</button><button class="sec" type="button" data-x="${esc(s.id)}">Retirer</button></div>`:""}</article>`;
 }
 $("q").oninput=render;$("fm").onchange=()=>{keep();render()};
 $("list").addEventListener("toggle",e=>{const d=e.target;if(!d.classList||!(d.classList.contains("dos")||d.classList.contains("sous"))||$("q").value)return;d.open?openSet.add(d.dataset.k):openSet.delete(d.dataset.k);keep()},true);
@@ -174,7 +202,7 @@ function clRow(k){const r=document.createElement("div");r.className="cl";r.inner
 $("addcl").onclick=()=>$("e_cl").append(clRow({matiere:$("fm").value||MAT[1],dossier:"",sous:""}));
 function open(s){editId=s?s.id:null;$("ft").textContent=s?"Modifier le site":"Ajouter un site";$("err").textContent="";
  $("e_t").value=s?.titre||"";$("e_u").value=s?.url||"";$("e_ty").value=s?.type||"";$("e_de").value=s?.description||"";
- formC=new Set(s?.cycles||[]);chips($("e_c"),formC,CYC);formK=new Set(s?.contenus||[]);chips($("e_k"),formK,KIN);$("e_cl").innerHTML="";(s?.classements||[{matiere:$("fm").value||MAT[1],dossier:"",sous:""}]).forEach(k=>$("e_cl").append(clRow(k)));$("dlg").showModal()}
+ formC=new Set(s?.cycles||[]);chips($("e_c"),formC,CYC);formK=new Set(s?.contenus||[]);chips($("e_k"),formK,KIN);formM=new Set(s?(s.classements||[]).map(k=>k.matiere):($("fm").value?[$("fm").value]:[]));chips($("e_m"),formM,MAT.filter(x=>x!=="Autre"));$("e_cl").innerHTML="";(s?.classements||[{matiere:$("fm").value||MAT[1],dossier:"",sous:""}]).forEach(k=>$("e_cl").append(clRow(k)));$("dlg").showModal()}
 $("add").onclick=()=>open();$("cancel").onclick=()=>$("dlg").close();
 let pend=null;
 $("list").onclick=async e=>{const ed=e.target.closest("[data-e]"),x=e.target.closest("[data-x]");
@@ -183,11 +211,18 @@ $("list").onclick=async e=>{const ed=e.target.closest("[data-e]"),x=e.target.clo
 $("frm").onsubmit=async e=>{e.preventDefault();const u=$("e_u").value.trim();
  if(!/^https?:\/\//i.test(u)){$("err").textContent="L’adresse doit commencer par https://";return}
  if(!formC.size){$("err").textContent="Choisissez au moins un cycle.";return}
- const cl=[...$("e_cl").children].map(r=>{const i=r.querySelectorAll("input");return{matiere:r.querySelector("select").value,dossier:i[0].value.trim()||"Ressources générales",sous:i[1].value.trim()}});
+ if(!ADMIN&&!formM.size){$("err").textContent="Choisissez au moins une matière.";return}
+ const cl=!ADMIN?MAT.filter(x=>formM.has(x)).map(x=>({matiere:x,dossier:PERSO,sous:""})):[...$("e_cl").children].map(r=>{const i=r.querySelectorAll("input");return{matiere:r.querySelector("select").value,dossier:i[0].value.trim()||"Ressources générales",sous:i[1].value.trim()}});
  const old=editId?sites.find(s=>s.id===editId):null;
  const rec={titre:$("e_t").value.trim(),url:u,type:$("e_ty").value.trim(),description:$("e_de").value.trim(),classements:cl,cycles:CYC.filter(c=>formC.has(c)),contenus:KIN.filter(k=>formK.has(k)),ajout:old?.ajout||today()};
- const id=editId||("s"+Date.now().toString(36));$("save").disabled=true;
+ const id=editId||((ADMIN?"s":"p")+Date.now().toString(36));$("save").disabled=true;
  try{await store.set(id,rec);$("dlg").close()}catch(err){$("err").textContent="Échec de l’enregistrement. Réessayez."}$("save").disabled=false};
+function persoStore(){try{perso=JSON.parse(localStorage.getItem("mes-sites-perso")||"{}")}catch(e){perso={}}
+ $("tools").innerHTML='<button class="sec" id="exp" type="button">Sauvegarder mes sites</button><label class="btn sec">Récupérer mes sites<input type="file" id="imp" accept=".json" hidden></label>';
+ const save=()=>{try{localStorage.setItem("mes-sites-perso",JSON.stringify(perso))}catch(e){}};
+ $("exp").onclick=()=>{const b=new Blob([JSON.stringify(perso,null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="mes-sites-personnels.json";a.click()};
+ $("imp").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const o=JSON.parse(await f.text());if(o&&typeof o==="object"){for(const[k,v]of Object.entries(o))if(/^p/.test(k)&&v&&v.titre)perso[k]=v;save();merge()}}catch(err){}e.target.value=""};
+ return{set:async(id,v)=>{if(v.supprime)delete perso[id];else perso[id]=v;save();merge()}}}
 function localStore(){try{over=JSON.parse(localStorage.getItem("mes-sites-modifs")||"{}")}catch(e){over={}}
  $("tools").innerHTML='<button class="sec" id="exp" type="button">Exporter mes ajouts</button><label class="btn sec">Importer<input type="file" id="imp" accept=".json" hidden></label>';
  $("exp").onclick=()=>{const b=new Blob([JSON.stringify(over,null,1)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="mes-modifications-sites.json";a.click()};
@@ -195,7 +230,7 @@ function localStore(){try{over=JSON.parse(localStorage.getItem("mes-sites-modifs
  const save=()=>{try{localStorage.setItem("mes-sites-modifs",JSON.stringify(over))}catch(e){}};
  return{set:async(id,v)=>{over[id]=v;save();merge()}}}
 fetch("sites.json").then(r=>r.json()).then(a=>{base=Array.isArray(a)?a:[];merge()}).catch(()=>{$("list").innerHTML='<p class="note">Impossible de charger la liste des sites.</p>'});
-store=localStore();merge();
+if(!ADMIN){document.body.classList.add("parent");document.title="Ressources éducatives pour l’école à la maison";$("h1").textContent="Ressources éducatives";$("sub").textContent="Une sélection de sites gratuits et de qualité, classés selon le programme québécois, du préscolaire au secondaire. Choisissez un cycle, une matière, puis ouvrez les dossiers.";$("add").textContent="+ Ajouter mon site";store=persoStore()}else store=localStore();merge();
 const cu=window.claude&&window.claude.use;
 if(cu)window.claude.use("db").then(db=>{if(!db)return;$("tools").innerHTML="";over={};
  store={set:async(id,v)=>db.doc("sites/"+id).set(v)};
