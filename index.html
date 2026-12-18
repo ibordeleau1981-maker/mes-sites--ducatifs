@@ -24,6 +24,9 @@ input,select,textarea,button{font:inherit;font-size:16px;color:var(--ink)}
 input[type=search],select,.f input,.f textarea,.f select{min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}
 input[type=search]{flex:1 1 240px}
 #fm{flex:0 1 280px}
+.row2{margin-top:10px}.row2 label{display:flex;flex-direction:column;gap:3px;font:700 13px Nunito;color:var(--soft);flex:1 1 260px;min-width:0}.row2 select{width:100%;font:400 15px inherit;color:var(--ink,#13203f)}.row2 select:disabled{opacity:.6}#fd option.l2{padding-left:14px}
+.reset{align-self:flex-end}
+body.parent .kchips{display:none}
 button,.btn{min-height:44px;padding:8px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:700;display:inline-flex;align-items:center}
 .pri{background:var(--red);color:#fff}
 .sec{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
@@ -101,12 +104,13 @@ body.parent .kicker{display:inline-block;background:var(--hl);color:#13203f;font
 <div class="tools" id="tools"></div>
 </div>
 <div class="flab">Cycle :</div><div class="chips" style="margin-top:2px" id="fc" role="group" aria-label="Cycle"></div>
-<div class="flab">Ce qu’on y trouve :</div><div class="chips" id="fk" role="group" aria-label="Ce qu’on y trouve"></div>
+<div class="row row2"><label>Dossier ou sous-dossier<select id="fd"></select></label><label>Type de ressource<select id="ft"></select></label><button type="button" class="sec reset" id="rz">Effacer les filtres</button></div>
+<div class="kchips"><div class="flab">Ce qu’on y trouve :</div><div class="chips" id="fk" role="group" aria-label="Ce qu’on y trouve"></div></div>
 </div></div>
 <main class="w"><section class="how" aria-label="Comment utiliser">
 <div><b><i>1</i>Choisissez le cycle</b><p>Cliquez sur le cycle de votre enfant pour ne garder que les sites qui lui conviennent.</p></div>
-<div><b><i>2</i>Ouvrez une matière</b><p>Chaque matière a ses dossiers et sous-dossiers, classés selon le programme québécois.</p></div>
-<div><b><i>3</i>Filtrez par contenu</b><p>Vidéos, jeux, exercices en ligne, PDF… choisissez ce que vous cherchez.</p></div>
+<div><b><i>2</i>Ouvrez une matière</b><p>Choisissez une matière, puis un dossier ou sous-dossier dans le menu déroulant (classés selon le programme québécois).</p></div>
+<div><b><i>3</i>Filtrez par contenu</b><p>Menu « Type de ressource » : vidéos, jeux, exercices en ligne, PDF… choisissez ce que vous cherchez.</p></div>
 <div><b><i>4</i>Ajoutez vos sites</b><p>Vos sites vont dans « Mes sites personnels » de chaque matière. Ils restent sur votre appareil seulement.</p></div>
 </section><div id="list"><p class="note">Chargement des sites…</p></div></main>
 
@@ -142,16 +146,30 @@ const ICON={"Éducation préscolaire":["🧸","#f4a261"],"Français, langue d'en
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
 const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-let base=[],over={},perso={},formM=new Set(),sites=[],store=null,editId=null,selC=new Set(),selK=new Set(),formK=new Set(),formC=new Set(),openSet=new Set();
-try{const s=JSON.parse(localStorage.getItem("mes-sites-filtres")||"{}");if(s.c)selC=new Set(s.c);if(s.k)selK=new Set(s.k);if(s.o)openSet=new Set(s.o)}catch(e){}
-const keep=()=>{try{localStorage.setItem("mes-sites-filtres",JSON.stringify({c:[...selC],k:[...selK],m:$("fm").value,o:[...openSet]}))}catch(e){}};
+let selD="",base=[],over={},perso={},formM=new Set(),sites=[],store=null,editId=null,selC=new Set(),selK=new Set(),formK=new Set(),formC=new Set(),openSet=new Set();
+try{const s=JSON.parse(localStorage.getItem("mes-sites-filtres")||"{}");if(s.c)selC=new Set(s.c);if(s.k)selK=new Set(s.k);if(s.o)openSet=new Set(s.o);if(s.d)selD=s.d}catch(e){}
+const keep=()=>{try{localStorage.setItem("mes-sites-filtres",JSON.stringify({c:[...selC],k:[...selK],m:$("fm").value,d:selD,o:[...openSet]}))}catch(e){}};
 $("fm").innerHTML='<option value="">Toutes les matières</option>'+MAT.map(m=>`<option>${esc(m)}</option>`).join("");
 try{$("fm").value=JSON.parse(localStorage.getItem("mes-sites-filtres")||"{}").m||""}catch(e){}
 function fix(x){if(x.classements)return x;const cl=[{matiere:x.matiere||"Autre",dossier:x.composante||x.sujet||"Ressources générales",sous:""}];const cy=[...new Set((x.degres||[]).map(d=>CYC[OLD[d]]).filter(Boolean))];return{...x,classements:cl,cycles:cy}}
 const chips=(el,set,list,cb)=>{el.innerHTML=list.map(d=>`<button type="button" class="chip" data-d="${esc(d)}" aria-pressed="${set.has(d)}">${esc(d)}</button>`).join("");el.onclick=e=>{const b=e.target.closest("[data-d]");if(!b)return;const d=b.dataset.d;set.has(d)?set.delete(d):set.add(d);b.setAttribute("aria-pressed",set.has(d));cb&&cb()}};
 chips($("fc"),selC,CYC,()=>{keep();render()});
-chips($("fk"),selK,KIN,()=>{keep();render()});
-function merge(){const m=new Map(base.map(b=>[b.id,b]));if(ADMIN){for(const[id,v]of Object.entries(over)){if(v.supprime)m.delete(id);else m.set(id,{...v,id})}}else{for(const[id,v]of Object.entries(perso))if(v&&v.titre)m.set(id,{...v,id,perso:true})}sites=[...m.values()].map(fix);render()}
+chips($("fk"),selK,KIN,()=>{keep();syncFt();render()});
+$("ft").innerHTML='<option value="">Tous les types de ressources</option>'+KIN.map(k=>`<option>${esc(k)}</option>`).join("")+'<option value="*" hidden>Plusieurs types choisis</option>';
+function syncFt(){$("ft").value=selK.size===0?"":selK.size===1?[...selK][0]:"*"}syncFt();
+$("ft").onchange=()=>{const v=$("ft").value;if(v==="*")return;selK.clear();if(v)selK.add(v);chips($("fk"),selK,KIN,()=>{keep();syncFt();render()});keep();render()};
+function fillFd(){const m=$("fm").value,el=$("fd");
+ if(!m){el.innerHTML='<option value="">Choisissez d’abord une matière</option>';el.disabled=true;selD="";return}
+ const t={};sites.forEach(s=>s.classements.forEach(k=>{if(k.matiere!==m)return;const d=k.dossier||"Ressources générales";const o=(t[d]??=new Set());const p=(k.sous||"").split(" › ");if(p[0])o.add(p[0]);if(p.length>1)o.add(p[0]+" › "+p.slice(1).join(" › "))}));
+ const ds=Object.keys(t).sort((a,b)=>dOrder(m,a,b));
+ const sk=x=>{const[a,...r]=x.split(" › ");return[a,r.join(" › ")]};
+ el.disabled=false;
+ el.innerHTML='<option value="">Tous les dossiers</option>'+ds.map(d=>{const ss=[...t[d]].sort((x,y)=>{const[a1,b1]=sk(x),[a2,b2]=sk(y);return a1===a2?sOrd(b1,b2):sOrd(a1,a2)});
+  return `<optgroup label="${esc((d===PERSO?"⭐ ":"")+d)}"><option value="${esc(JSON.stringify([d,""]))}">${esc(d)} (tout le dossier)</option>`+ss.map(x=>{const[a,b]=sk(x);return `<option class="l2" value="${esc(JSON.stringify([d,x]))}">${b?"    ↳ "+esc(b):"  "+esc(a)}</option>`}).join("")+"</optgroup>"}).join("");
+ el.value=selD;if(el.value!==selD&&sites.length){selD="";el.value=""}}
+$("fd").onchange=()=>{selD=$("fd").value;keep();render()};
+$("rz").onclick=()=>{selC.clear();selK.clear();selD="";$("q").value="";$("fm").value="";chips($("fc"),selC,CYC,()=>{keep();render()});chips($("fk"),selK,KIN,()=>{keep();syncFt();render()});syncFt();fillFd();keep();render()};
+function merge(){const m=new Map(base.map(b=>[b.id,b]));if(ADMIN){for(const[id,v]of Object.entries(over)){if(v.supprime)m.delete(id);else m.set(id,{...v,id})}}else{for(const[id,v]of Object.entries(perso))if(v&&v.titre)m.set(id,{...v,id,perso:true})}sites=[...m.values()].map(fix);fillFd();render()}
 const dOrder=(m,a,b)=>{if(a===PERSO)return -1;if(b===PERSO)return 1;const L=DORD[m];if(L){const ia=L.indexOf(a),ib=L.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b,"fr")}if(a==="Ressources générales")return -1;if(b==="Ressources générales")return 1;return a.localeCompare(b,"fr")};
 const SORD=["Alphabet", "Syllabes simples", "Syllabes inverses", "Syllabes complexes", "Fluidité de lecture de mots", "Fluidité de lecture de phrases", "Fluidité de lecture de textes", "Fluidité de lecture", "Stratégies de lecture", "Vocabulaire", "Compréhension de lecture", "Compréhension explicite", "Compréhension implicite (inférences)", "Réaction", "Appréciation", "Interprétation", "Textes et questionnaires", "Épreuves et évaluations", "Types de textes", "Narratif", "Descriptif", "Explicatif", "Justificatif", "Poétique", "Argumentatif", "Textes modèles", "Littérature jeunesse et romans", "Textes d'actualité", "Recherche d'information", "Calligraphie et graphomotricité", "Orthographe d'usage et dictées", "Structure de phrases", "Écriture par type de texte", "Démarche (planifier, rédiger, réviser)", "Ponctuation", "Outils d'aide à la rédaction", "Grilles d'évaluation", "Classes de mots", "Groupes et fonctions", "Phrase de base et transformations", "Accords", "Dictionnaires et outils", "Jeux de langue", "Temps simples", "Temps composés", "Modes", "Verbes irréguliers", "Écoute", "Exposé", "Discussion et débat", "Conscience phonologique", "Nombres et numération", "Opérations", "Tables d'addition et de multiplication", "Fractions, décimaux et pourcentages", "Rapports et taux", "Vue d'ensemble", "Interroger les réalités sociales (sec. 1-2)", "Interpréter avec la méthode historique", "Construire sa conscience citoyenne (sec. 1-2)", "Caractériser une période (sec. 3-4)", "La sédentarisation (Préhistoire)", "L'émergence d'une civilisation (Mésopotamie)", "Une première expérience de démocratie (Athènes)", "La romanisation (Rome)", "La christianisation de l'Occident (Moyen Âge)", "L'essor urbain et commercial (Moyen Âge)", "Le renouvellement de la vision de l'homme (Renaissance)", "L'expansion européenne dans le monde", "Les révolutions américaine ou française", "L'industrialisation", "L'expansion du monde industriel (impérialisme)", "La reconnaissance des libertés et des droits civils", "Des origines à 1608", "1608-1760 : la société coloniale française", "1760-1791 : la Conquête et le changement d'empire", "1791-1840 : revendications et luttes nationales", "1840-1896 : la formation du régime fédéral canadien", "1896-1945 : nationalismes et autonomie du Canada", "1945-1980 : modernisation du Québec et Révolution tranquille", "1980 à nos jours : les choix de société", "La société iroquoienne vers 1500", "La société algonquienne vers 1500", "La société française en Nouvelle-France vers 1645", "La société canadienne en Nouvelle-France vers 1745", "La société canadienne vers 1820", "La société québécoise vers 1905", "La société québécoise vers 1980"];
 const sOrd=(a,b)=>{if(a==="")return -1;if(b==="")return 1;const ia=SORD.indexOf(a),ib=SORD.indexOf(b);return(ia<0?99:ia)-(ib<0?99:ib)||a.localeCompare(b,"fr")};
@@ -169,14 +187,16 @@ function sousHtml(subs,m,key,auto){CURM=m;
 function render(){
  const q=norm($("q").value),fm=$("fm").value;
  const f=sites.filter(s=>(!selC.size||s.cycles.some(c=>selC.has(c)))&&(!selK.size||(s.contenus||[]).some(c=>selK.has(c)))&&(!q||norm([s.titre,s.type,s.description,...(s.contenus||[]),...s.classements.flatMap(k=>[k.matiere,k.dossier,k.sous])].join(" ")).includes(q)));
- const np=sites.filter(s=>s.perso).length;
- $("stats").innerHTML=`<div><b>${sites.length-np}</b><span>sites choisis</span></div>${np?`<div><b>${np}</b><span>mes sites</span></div>`:""}<div><b>${new Set(sites.flatMap(s=>s.classements.map(k=>k.matiere))).size}</b><span>matières</span></div><div><b>${f.length}</b><span>affichés</span></div>`;
  const tree={};
- f.forEach(s=>s.classements.forEach(k=>{if(fm&&k.matiere!==fm)return;((tree[k.matiere]??={})[k.dossier||"Ressources générales"]??={});((tree[k.matiere][k.dossier||"Ressources générales"])[k.sous||""]??=[]).push(s)}));
+ let D=null;try{D=selD&&fm?JSON.parse(selD):null}catch(e){}
+ f.forEach(s=>s.classements.forEach(k=>{if(fm&&k.matiere!==fm)return;if(D){if((k.dossier||"Ressources générales")!==D[0])return;const so=k.sous||"";if(D[1]&&so!==D[1]&&!so.startsWith(D[1]+" › "))return}((tree[k.matiere]??={})[k.dossier||"Ressources générales"]??={});((tree[k.matiere][k.dossier||"Ressources générales"])[k.sous||""]??=[]).push(s)}));
+ const shown=new Set(Object.values(tree).flatMap(ds=>Object.values(ds).flatMap(o=>Object.values(o).flat())).map(s=>s.id));
+ const np=sites.filter(s=>s.perso).length;
+ $("stats").innerHTML=`<div><b>${sites.length-np}</b><span>sites choisis</span></div>${np?`<div><b>${np}</b><span>mes sites</span></div>`:""}<div><b>${new Set(sites.flatMap(s=>s.classements.map(k=>k.matiere))).size}</b><span>matières</span></div><div><b>${shown.size}</b><span>affichés</span></div>`;
  const mats=MAT.filter(m=>tree[m]).concat(Object.keys(tree).filter(m=>!MAT.includes(m)));
  if(!sites.length){$("list").innerHTML='<p class="note">Aucun site pour l’instant.</p>';return}
  if(!mats.length){$("list").innerHTML='<p class="note">Aucun site ne correspond à ces filtres.</p>';return}
- const auto=!!q;
+ const auto=!!q||!!D;
  $("list").innerHTML=mats.map(m=>{const ds=tree[m];const n=new Set(Object.values(ds).flatMap(o=>Object.values(o).flat()).map(s=>s.id)).size;
   const ic=ICON[m]||["📌","#6c757d"];
   return `<div style="--mc:${ic[1]}"><h2 class="mat"><span class="ic" aria-hidden="true">${ic[0]}</span>${esc(m)}<small>${n} site${n>1?"s":""}</small></h2>`+Object.keys(ds).sort((a,b)=>dOrder(m,a,b)).map(d=>{const subs=ds[d];const key=m+"|"+d;const all=new Set(Object.values(subs).flat().map(s=>s.id)).size;
@@ -193,7 +213,7 @@ function card(s,m){
  ${s.description?`<p class="desc">${esc(s.description)}</p>`:""}
  ${ADMIN||s.perso?`<div class="acts"><button class="sec" type="button" data-e="${esc(s.id)}">Modifier</button><button class="sec" type="button" data-x="${esc(s.id)}">Retirer</button></div>`:""}</article>`;
 }
-$("q").oninput=render;$("fm").onchange=()=>{keep();render()};
+$("q").oninput=render;$("fm").onchange=()=>{selD="";fillFd();keep();render()};
 $("list").addEventListener("toggle",e=>{const d=e.target;if(!d.classList||!(d.classList.contains("dos")||d.classList.contains("sous"))||$("q").value)return;d.open?openSet.add(d.dataset.k):openSet.delete(d.dataset.k);keep()},true);
 function today(){const t=new Date();return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`}
 function dossiersOf(m){const s=new Set(DORD[m]||[]);sites.forEach(x=>x.classements.forEach(k=>{if(k.matiere===m&&k.dossier)s.add(k.dossier)}));return[...s]}
