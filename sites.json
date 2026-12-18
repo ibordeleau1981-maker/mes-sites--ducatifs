@@ -2291,8 +2291,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -2309,8 +2309,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Le renouvellement de la vision de l'homme (Renaissance)"
 }
 ],
 "cycles": [
@@ -2327,8 +2327,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -2345,8 +2345,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "1608-1760 : la société coloniale française"
 }
 ],
 "cycles": [
@@ -2383,8 +2383,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "1791-1840 : revendications et luttes nationales"
 }
 ],
 "cycles": [
@@ -4896,8 +4896,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "La sédentarisation (Préhistoire)"
 },
 {
 "matiere": "Univers social (primaire)",
@@ -4919,8 +4919,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "1840-1896 : la formation du régime fédéral canadien"
 }
 ],
 "cycles": [
@@ -4939,6 +4939,11 @@
 "matiere": "Histoire (secondaire)",
 "dossier": "Ressources générales",
 "sous": ""
+},
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Compétences",
+"sous": "Interpréter avec la méthode historique"
 }
 ],
 "cycles": [
@@ -4956,8 +4961,13 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
+},
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Compétences",
+"sous": "Construire sa conscience citoyenne (sec. 1-2)"
 }
 ],
 "cycles": [
@@ -4975,8 +4985,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Le renouvellement de la vision de l'homme (Renaissance)"
 }
 ],
 "cycles": [
@@ -5036,8 +5046,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "La christianisation de l'Occident (Moyen Âge)"
 }
 ],
 "cycles": [
@@ -5054,8 +5064,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5072,8 +5082,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5133,8 +5143,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Les révolutions américaine ou française"
 }
 ],
 "cycles": [
@@ -5151,8 +5161,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Les révolutions américaine ou française"
 }
 ],
 "cycles": [
@@ -5169,8 +5179,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Les révolutions américaine ou française"
 }
 ],
 "cycles": [
@@ -5208,8 +5218,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5226,8 +5236,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5244,13 +5254,18 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 },
 {
 "matiere": "Géographie (secondaire)",
 "dossier": "Ressources générales",
 "sous": ""
+},
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Compétences",
+"sous": "Interpréter avec la méthode historique"
 }
 ],
 "cycles": [
@@ -5267,8 +5282,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5285,8 +5300,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5303,8 +5318,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5321,8 +5336,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -7128,8 +7143,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
 },
 {
 "matiere": "Géographie (secondaire)",
@@ -7151,8 +7166,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "La romanisation (Rome)"
 }
 ],
 "cycles": [
@@ -7169,8 +7184,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -7206,8 +7221,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -7224,8 +7239,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "La reconnaissance des libertés et des droits civils"
 }
 ],
 "cycles": [
@@ -7261,8 +7276,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "1608-1760 : la société coloniale française"
 }
 ],
 "cycles": [
@@ -7279,8 +7294,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -7297,8 +7312,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "La sédentarisation (Préhistoire)"
 }
 ],
 "cycles": [
@@ -7315,8 +7330,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -7333,8 +7348,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -7370,8 +7385,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté",
-"sous": ""
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -8556,8 +8571,13 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
+},
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Compétences",
+"sous": "Construire sa conscience citoyenne (sec. 1-2)"
 }
 ],
 "cycles": [
@@ -8618,8 +8638,8 @@
 "classements": [
 {
 "matiere": "Histoire (secondaire)",
-"dossier": "Histoire du Québec et du Canada",
-"sous": ""
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "1896-1945 : nationalismes et autonomie du Canada"
 }
 ],
 "cycles": [
