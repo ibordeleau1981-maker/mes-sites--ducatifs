@@ -544,8 +544,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Lexique et vocabulaire"
+"dossier": "Lecture",
+"sous": "Vocabulaire"
 }
 ],
 "cycles": [
@@ -745,8 +745,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Lexique et vocabulaire"
+"dossier": "Lecture",
+"sous": "Vocabulaire"
 }
 ],
 "cycles": [
@@ -830,7 +830,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Grammaire",
-"sous": "Grammaire de la phrase"
+"sous": "Phrase de base et transformations"
 }
 ],
 "cycles": [
@@ -850,7 +850,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Poésie et fables"
+"sous": "Types de textes › Poétique"
 }
 ],
 "cycles": [
@@ -869,7 +869,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Poésie et fables"
+"sous": "Types de textes › Poétique"
 }
 ],
 "cycles": [
@@ -888,7 +888,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Poésie et fables"
+"sous": "Types de textes › Poétique"
 }
 ],
 "cycles": [
@@ -907,12 +907,12 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": "Lecture et écriture"
+"sous": "Écriture par type de texte › Narratif"
 },
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Littérature"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -968,7 +968,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Littérature"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -986,8 +986,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Lexique et vocabulaire"
+"dossier": "Lecture",
+"sous": "Vocabulaire"
 }
 ],
 "cycles": [
@@ -1024,8 +1024,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Lexique et vocabulaire"
+"dossier": "Lecture",
+"sous": "Vocabulaire"
 }
 ],
 "cycles": [
@@ -1064,7 +1064,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": "Lecture et écriture"
+"sous": "Écriture par type de texte › Textes modèles"
 },
 {
 "matiere": "Français, langue d'enseignement",
@@ -1088,7 +1088,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": "Lecture et écriture"
+"sous": "Écriture par type de texte › Textes modèles"
 },
 {
 "matiere": "Français, langue d'enseignement",
@@ -1112,7 +1112,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Compréhension de lecture › Stratégies de lecture"
+"sous": "Stratégies de lecture"
 }
 ],
 "cycles": [
@@ -1130,7 +1130,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Écriture par type de texte › Justificatif"
 }
 ],
 "cycles": [
@@ -1149,7 +1149,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Démarche (planifier, rédiger, réviser)"
 }
 ],
 "cycles": [
@@ -1167,7 +1167,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Écriture par type de texte › Argumentatif"
 }
 ],
 "cycles": [
@@ -1185,7 +1185,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": "Révision et correction"
+"sous": "Démarche (planifier, rédiger, réviser)"
 }
 ],
 "cycles": [
@@ -1204,12 +1204,12 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": "Lecture et écriture"
+"sous": "Démarche (planifier, rédiger, réviser)"
 },
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Compréhension de lecture › Stratégies de lecture"
+"sous": "Stratégies de lecture"
 }
 ],
 "cycles": [
@@ -1230,7 +1230,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Littérature"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -1252,7 +1252,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -1274,7 +1274,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -1858,7 +1858,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -2363,8 +2363,8 @@
 "classements": [
 {
 "matiere": "Univers social (primaire)",
-"dossier": "Sociétés",
-"sous": ""
+"dossier": "Sociétés et périodes",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -2402,7 +2402,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Conjugaison",
-"sous": ""
+"sous": "Temps simples"
 }
 ],
 "cycles": [
@@ -2601,7 +2601,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -2660,7 +2660,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -2680,7 +2680,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -2722,7 +2722,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -2740,8 +2740,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Orthographe"
+"dossier": "Écriture",
+"sous": "Orthographe d'usage et dictées"
 }
 ],
 "cycles": [
@@ -2823,8 +2823,8 @@
 "classements": [
 {
 "matiere": "Univers social (primaire)",
-"dossier": "Sociétés",
-"sous": ""
+"dossier": "Sociétés et périodes",
+"sous": "La société algonquienne vers 1500"
 }
 ],
 "cycles": [
@@ -3153,7 +3153,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Calligraphie et graphomotricité"
 },
 {
 "matiere": "Adaptation scolaire et besoins particuliers",
@@ -3177,7 +3177,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Littérature"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -3488,7 +3488,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Démarche (planifier, rédiger, réviser)"
 }
 ],
 "cycles": [
@@ -3508,12 +3508,12 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": "Lecture et écriture"
+"sous": "Démarche (planifier, rédiger, réviser)"
 },
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Compréhension de lecture › Stratégies de lecture"
+"sous": "Stratégies de lecture"
 }
 ],
 "cycles": [
@@ -3568,7 +3568,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": "Révision et correction"
+"sous": "Démarche (planifier, rédiger, réviser)"
 }
 ],
 "cycles": [
@@ -3588,7 +3588,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Démarche (planifier, rédiger, réviser)"
 }
 ],
 "cycles": [
@@ -3608,7 +3608,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Démarche (planifier, rédiger, réviser)"
 }
 ],
 "cycles": [
@@ -3752,7 +3752,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -4060,7 +4060,7 @@
 "classements": [
 {
 "matiere": "Anglais, langue seconde",
-"dossier": "Communication orale",
+"dossier": "Oral",
 "sous": ""
 }
 ],
@@ -4283,8 +4283,8 @@
 "classements": [
 {
 "matiere": "Univers social (primaire)",
-"dossier": "Sociétés",
-"sous": ""
+"dossier": "Sociétés et périodes",
+"sous": "La société iroquoienne vers 1500"
 }
 ],
 "cycles": [
@@ -4301,8 +4301,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Expériences",
-"sous": ""
+"dossier": "Démarche scientifique",
+"sous": "Expériences"
 }
 ],
 "cycles": [
@@ -4437,7 +4437,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -4533,7 +4533,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Grammaire",
-"sous": "Grammaire du texte et des mots"
+"sous": "Classes de mots"
 }
 ],
 "cycles": [
@@ -4901,8 +4901,8 @@
 },
 {
 "matiere": "Univers social (primaire)",
-"dossier": "Sociétés",
-"sous": ""
+"dossier": "Sociétés et périodes",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5009,7 +5009,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Structure de phrases"
 }
 ],
 "cycles": [
@@ -5105,8 +5105,8 @@
 },
 {
 "matiere": "Univers social (primaire)",
-"dossier": "Sociétés",
-"sous": ""
+"dossier": "Sociétés et périodes",
+"sous": "Vue d'ensemble"
 }
 ],
 "cycles": [
@@ -5373,8 +5373,8 @@
 "classements": [
 {
 "matiere": "Univers social (primaire)",
-"dossier": "Sociétés",
-"sous": ""
+"dossier": "Sociétés et périodes",
+"sous": "La société iroquoienne vers 1500"
 }
 ],
 "cycles": [
@@ -5430,7 +5430,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Grilles d'évaluation"
 }
 ],
 "cycles": [
@@ -5448,7 +5448,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Compréhension de lecture › Stratégies de lecture"
+"sous": "Stratégies de lecture"
 }
 ],
 "cycles": [
@@ -5508,7 +5508,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Communication orale",
-"sous": ""
+"sous": "Grilles d'évaluation"
 }
 ],
 "cycles": [
@@ -5625,8 +5625,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Orthographe"
+"dossier": "Écriture",
+"sous": "Orthographe d'usage et dictées"
 }
 ],
 "cycles": [
@@ -5667,7 +5667,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Écriture par type de texte › Justificatif"
 }
 ],
 "cycles": [
@@ -5685,7 +5685,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Écriture par type de texte › Justificatif"
 }
 ],
 "cycles": [
@@ -5762,7 +5762,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Grammaire",
-"sous": "Grammaire du texte et des mots"
+"sous": ""
 }
 ],
 "cycles": [
@@ -5780,7 +5780,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Écriture par type de texte › Justificatif"
 }
 ],
 "cycles": [
@@ -5797,8 +5797,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Lexique et vocabulaire"
+"dossier": "Lecture",
+"sous": "Vocabulaire"
 }
 ],
 "cycles": [
@@ -5837,8 +5837,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Lexique et vocabulaire"
+"dossier": "Lecture",
+"sous": "Vocabulaire"
 }
 ],
 "cycles": [
@@ -5894,8 +5894,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Expériences",
-"sous": ""
+"dossier": "Démarche scientifique",
+"sous": "Expériences"
 }
 ],
 "cycles": [
@@ -6076,8 +6076,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Expériences",
-"sous": ""
+"dossier": "Démarche scientifique",
+"sous": "Expériences"
 }
 ],
 "cycles": [
@@ -6118,8 +6118,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Expériences",
-"sous": ""
+"dossier": "Démarche scientifique",
+"sous": "Expériences"
 }
 ],
 "cycles": [
@@ -6139,7 +6139,7 @@
 {
 "matiere": "Science et technologie",
 "dossier": "Univers matériel",
-"sous": ""
+"sous": "Électricité"
 }
 ],
 "cycles": [
@@ -6158,8 +6158,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Orthographe"
+"dossier": "Écriture",
+"sous": "Orthographe d'usage et dictées"
 }
 ],
 "cycles": [
@@ -6943,7 +6943,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Grammaire",
-"sous": "Grammaire du texte et des mots"
+"sous": "Accords"
 }
 ],
 "cycles": [
@@ -6985,8 +6985,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Lexique et vocabulaire"
+"dossier": "Lecture",
+"sous": "Vocabulaire"
 }
 ],
 "cycles": [
@@ -7442,8 +7442,13 @@
 "classements": [
 {
 "matiere": "Univers social (primaire)",
-"dossier": "Sociétés",
-"sous": ""
+"dossier": "Sociétés et périodes",
+"sous": "La société française en Nouvelle-France vers 1645"
+},
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Sociétés et périodes",
+"sous": "La société canadienne en Nouvelle-France vers 1745"
 }
 ],
 "cycles": [
@@ -7685,7 +7690,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Démarche (planifier, rédiger, réviser)"
 }
 ],
 "cycles": [
@@ -7759,7 +7764,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Grammaire",
-"sous": "Grammaire du texte et des mots"
+"sous": ""
 }
 ],
 "cycles": [
@@ -7778,8 +7783,8 @@
 "classements": [
 {
 "matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Orthographe"
+"dossier": "Écriture",
+"sous": "Orthographe d'usage et dictées"
 }
 ],
 "cycles": [
@@ -7798,7 +7803,7 @@
 "classements": [
 {
 "matiere": "Anglais, langue seconde",
-"dossier": "Grammaire",
+"dossier": "Oral",
 "sous": ""
 }
 ],
@@ -8079,8 +8084,8 @@
 },
 {
 "matiere": "Science et technologie",
-"dossier": "Programmation",
-"sous": ""
+"dossier": "Univers technologique",
+"sous": "Programmation"
 }
 ],
 "cycles": [
@@ -8225,7 +8230,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Démarche (planifier, rédiger, réviser)"
 }
 ],
 "cycles": [
@@ -8245,7 +8250,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Grammaire",
-"sous": "Grammaire de la phrase"
+"sous": "Phrase de base et transformations"
 }
 ],
 "cycles": [
@@ -8618,7 +8623,7 @@
 },
 {
 "matiere": "Univers social (primaire)",
-"dossier": "Ressources générales",
+"dossier": "Histoire du Québec et du Canada",
 "sous": ""
 }
 ],
@@ -8720,7 +8725,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Lecture",
-"sous": "Livres et textes à lire"
+"sous": "Littérature jeunesse et romans"
 }
 ],
 "cycles": [
@@ -8806,7 +8811,7 @@
 {
 "matiere": "Français, langue d'enseignement",
 "dossier": "Écriture",
-"sous": ""
+"sous": "Écriture par type de texte › Descriptif"
 }
 ],
 "cycles": [
