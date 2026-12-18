@@ -187,30 +187,9 @@
 ]
 },
 {
-"id": "fav-008",
-"titre": "Sons voyelles (CLÉ Montréal)",
-"url": "https://www.clemontreal.org/fr/sujet/sons-voyelles-1/",
-"type": "Fiches et activités (alphabétisation)",
-"description": "Favori : Sons Voyelles 1 Archives — Centre de lecture et d'écriture (CLÉ Montréal). Dossier : Sites scolaires réguliers / Sites d'achats de ressources pédago / Sites  pour ados et adultes niveau primaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": "Alphabet"
-}
-],
-"cycles": [
-"1er cycle du primaire"
-],
-"contenus": [
-"PDF à télécharger"
-]
-},
-{
 "id": "fav-009",
-"titre": "Sons du français (CLÉ Montréal)",
-"url": "https://www.clemontreal.org/fr/sujet/sons-du-francais/",
+"titre": "Exercices sur les sons (CLÉ Montréal)",
+"url": "https://www.clemontreal.org/fr/index.php/exercices-sons/",
 "type": "Fiches et activités (alphabétisation)",
 "description": "Favori : Sons du Français Archives — Centre de lecture et d'écriture (CLÉ Montréal). Dossier : Sites scolaires réguliers / Sites d'achats de ressources pédago / Sites  pour ados et adultes niveau primaire.",
 "ajout": "2026-12-16",
@@ -875,102 +854,6 @@
 ]
 },
 {
-"id": "fav-035",
-"titre": "Guide de l'enseignant InfoWeb (PDF)",
-"url": "https://www.faireunerecherche.fse.ulaval.ca/fichiers/site_mmottet_2014/documents/CompInf/capsules/InfoWeb-GuideEnseignant.pdf",
-"type": "Guide PDF",
-"description": "Favori : InfoWeb-GuideEnseignant.pdf. Dossier : Sites scolaires réguliers / Français.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": "Recherche d'information"
-}
-],
-"cycles": [
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"PDF à télécharger",
-"Guides et planifications pour le parent"
-]
-},
-{
-"id": "fav-036",
-"titre": "Capsules « Faire une recherche » (M. Mottet)",
-"url": "https://www.faireunerecherche.fse.ulaval.ca/ressources/capsules/",
-"type": "Capsules vidéo",
-"description": "Favori : Capsules vidéos de formation - Martine Mottet. Dossier : Sites scolaires réguliers / Français / Faire une recherche, ça s'apprend.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": "Recherche d'information"
-}
-],
-"cycles": [
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Vidéos"
-]
-},
-{
-"id": "fav-037",
-"titre": "Faire une recherche, ça s'apprend",
-"url": "https://www.faireunerecherche.fse.ulaval.ca/",
-"type": "Site de ressources",
-"description": "Favori : Martine Mottet. Dossier : Sites scolaires réguliers / Français / Faire une recherche, ça s'apprend.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": "Recherche d'information"
-}
-],
-"cycles": [
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
-"id": "fav-038",
-"titre": "Analyseur de phrases",
-"url": "https://www.lexisrex.com/Fran%C3%A7ais/%C3%89tude-de-la-Phrase",
-"type": "Outil en ligne",
-"description": "Favori : Analyseur de phrases françaises. Dossier : Sites scolaires réguliers / Français.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Phrase de base et transformations"
-}
-],
-"cycles": [
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Outils en ligne (dictionnaires, cartes, générateurs)"
-]
-},
-{
 "id": "fav-039",
 "titre": "Tout à coup la poésie (Dans vos mains)",
 "url": "https://www.toutacouplapoesie.ca/dans-vos-mains",
@@ -1518,31 +1401,6 @@
 ]
 },
 {
-"id": "fav-062",
-"titre": "Projet de sens",
-"url": "https://projetdesens.com/tiki-index.php",
-"type": "Site de référence",
-"description": "Favori : Accueil : Projet de sens. Dossier : Sites scolaires réguliers / Français / Primaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Adaptation scolaire et besoins particuliers",
-"dossier": "Gestion mentale",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire",
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
 "id": "fav-063",
 "titre": "Kahoot! Découvrir (quiz prêts)",
 "url": "https://create.kahoot.it/discover?language=fr",
@@ -2063,31 +1921,6 @@
 ],
 "contenus": [
 "Payant ou abonnement"
-]
-},
-{
-"id": "fav-086",
-"titre": "Gestes mentaux (Projet de sens)",
-"url": "http://gestesmentaux.com/tiki-index.php",
-"type": "Site de référence",
-"description": "Favori : Projet de sens. Dossier : Sites scolaires réguliers.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Adaptation scolaire et besoins particuliers",
-"dossier": "Gestion mentale",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire",
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3029,29 +2862,6 @@
 ]
 },
 {
-"id": "fav-129",
-"titre": "Détectives de l'ADN environnemental (École en réseau)",
-"url": "https://eer.qc.ca/activites-en-reseau/177427676082-detectives-de-ladn-environnemental",
-"type": "Activité en réseau",
-"description": "Favori : Détectives de l'ADN environnemental | École en réseau. Dossier : Sites scolaires réguliers.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Science et technologie",
-"dossier": "Univers vivant",
-"sous": ""
-}
-],
-"cycles": [
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
 "id": "fav-130",
 "titre": "Évaluation CCQ (Genially)",
 "url": "https://view.genially.com/65fdc78d4d817b0014d2c51a",
@@ -3926,53 +3736,6 @@
 ]
 },
 {
-"id": "fav-168",
-"titre": "ECR à la maison (Vivre ensemble à l'école)",
-"url": "https://ensemblealecole.ca/banque-de-ressources/ressources/ecr-a-la-maison/",
-"type": "Activités",
-"description": "Favori : ECR à la maison - Vivre ensemble à l'école. Dossier : Primaire seulement / ECR.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Culture et citoyenneté québécoise",
-"dossier": "Vivre ensemble",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire",
-"2e cycle du primaire",
-"3e cycle du primaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
-"id": "fav-169",
-"titre": "36 questions pour mieux se connaître",
-"url": "https://ensemblealecole.ca/banque-de-ressources/ressources/36-questions-pour-mieux-se-connaitre-jeu-questionnaire/",
-"type": "Jeu-questionnaire",
-"description": "Favori : 36 questions pour mieux se connaître | Jeu-questionnaire - Vivre ensemble à l'école. Dossier : Primaire seulement / ECR.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Culture et citoyenneté québécoise",
-"dossier": "Vivre ensemble",
-"sous": ""
-}
-],
-"cycles": [
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Exercices interactifs ou en ligne",
-"Jeux en ligne"
-]
-},
-{
 "id": "fav-170",
 "titre": "La Maîtresse et ses Monstrueux",
 "url": "https://lamaitresseetsesmonstrueux.wordpress.com/",
@@ -4816,29 +4579,6 @@
 ]
 },
 {
-"id": "fav-209",
-"titre": "École primaire numérique (Côte d'Ivoire)",
-"url": "https://primaire-ci.online/",
-"type": "Cours en ligne",
-"description": "Favori : CÔTE D'IVOIRE École Primaire Numérique. Dossier : Primaire seulement.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Ressources multidisciplinaires",
-"dossier": "Plateformes",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire",
-"2e cycle du primaire",
-"3e cycle du primaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
 "id": "fav-210",
 "titre": "Cycle 2, fichiers pédagogiques (Cahiers ludiques)",
 "url": "https://cahiersludiques.com/categorie-produit/cycle-2-fiches-dactivite/",
@@ -5022,27 +4762,6 @@
 ],
 "cycles": [
 "3e cycle du primaire"
-],
-"contenus": [
-"Guides et planifications pour le parent"
-]
-},
-{
-"id": "fav-218",
-"titre": "1er cycle (pppcsdps)",
-"url": "https://pppcsdps.wixsite.com/pppcsdps/1er-cycle-1",
-"type": "Ressources pour l'enseignant",
-"description": "Favori : 1er cycle | pppcsdps. Dossier : Primaire seulement / POUR PROFESSEUR.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Outils et formation pour l'enseignant",
-"dossier": "Planification",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire"
 ],
 "contenus": [
 "Guides et planifications pour le parent"
@@ -5774,27 +5493,6 @@
 ]
 },
 {
-"id": "fav-251",
-"titre": "Renouvellement de la vision de l'homme",
-"url": "https://seduc.cssdd.gouv.qc.ca/sec-uv/le-renouvellement-de-la-vision-de-lhomme/",
-"type": "Site de cours",
-"description": "Favori : Univers social au secondaireLe renouvellement de la vision de l'homme - Univers social au secondaire. Dossier : Secondaire seulement / Histoire / Secondaire 1 et 2.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Histoire (secondaire)",
-"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
-"sous": "Le renouvellement de la vision de l'homme (Renaissance)"
-}
-],
-"cycles": [
-"1er cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
 "id": "fav-252",
 "titre": "La phrase histoire (capsules)",
 "url": "https://sites.google.com/csdecou.net/la-ph/capsules",
@@ -6295,49 +5993,6 @@
 ]
 },
 {
-"id": "fav-275",
-"titre": "Grille d'auto-évaluation, récit d'aventures",
-"url": "http://heritage.csdecou.qc.ca/roye/etapes-decriture/grille-devaluation/",
-"type": "Grille",
-"description": "Favori : Grille d’auto-évaluation – Un guide pour mieux écrire le récit d'aventures. Dossier : Secondaire seulement / Français au secondaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Écriture",
-"sous": "Grilles d'évaluation"
-}
-],
-"cycles": [
-"1er cycle du secondaire"
-],
-"contenus": [
-"PDF à télécharger",
-"Guides et planifications pour le parent"
-]
-},
-{
-"id": "fav-276",
-"titre": "Les stratégies de lecture",
-"url": "http://heritage.csdecou.qc.ca/beaulieum/",
-"type": "Site de ressources",
-"description": "Favori : Les stratégies de lecture. Dossier : Secondaire seulement / Français au secondaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": "Stratégies de lecture"
-}
-],
-"cycles": [
-"1er cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
 "id": "fav-277",
 "titre": "Grilles d'évaluation (Institut Tshakapesh)",
 "url": "https://www.tshakapesh.ca/education/travailler-aupres-des-eleves-innus/grilles-devaluation/",
@@ -6454,28 +6109,6 @@
 "contenus": [
 "Jeux en ligne",
 "Guides et planifications pour le parent"
-]
-},
-{
-"id": "fav-282",
-"titre": "Jeux de la trousse CCDMD",
-"url": "https://trousse.ccdmd.qc.ca/jeux/",
-"type": "Jeux en ligne",
-"description": "Favori : Jeux - Trousse pour les enseignantes et enseignants du collégial. Dossier : Secondaire seulement / Français au secondaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Grammaire",
-"sous": "Jeux de langue"
-}
-],
-"cycles": [
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Jeux en ligne"
 ]
 },
 {
@@ -6746,54 +6379,6 @@
 ]
 },
 {
-"id": "fav-296",
-"titre": "Catalogue de ressources (Vivre ensemble à l'école)",
-"url": "https://ensemblealecole.ca/banque-de-ressources/",
-"type": "Banque de ressources",
-"description": "Favori : Catalogue de ressources - Vivre ensemble à l'école. Dossier : Secondaire seulement / ECR.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Culture et citoyenneté québécoise",
-"dossier": "Vivre ensemble",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire",
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
-"id": "fav-297",
-"titre": "Exercices PDF de vocabulaire (CCDMD)",
-"url": "https://www.ccdmd.qc.ca/fr/exercices_pdf/?id=44",
-"type": "Exercices PDF",
-"description": "Favori : CCDMD - Exercices PDF - Vocabulaire. Dossier : Secondaire seulement / ECR.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": "Vocabulaire"
-}
-],
-"cycles": [
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Exercices interactifs ou en ligne",
-"PDF à télécharger"
-]
-},
-{
 "id": "fav-298",
 "titre": "Tableau périodique à imprimer",
 "url": "https://modelesetplus.com/education/tableau-periodique/#tableau-periodique-vierge",
@@ -6814,28 +6399,6 @@
 "contenus": [
 "PDF à télécharger",
 "Outils en ligne (dictionnaires, cartes, générateurs)"
-]
-},
-{
-"id": "fav-299",
-"titre": "Trousse sciences (CCDMD)",
-"url": "https://trousse.ccdmd.qc.ca/sciences/",
-"type": "Ressources",
-"description": "Favori : Sciences - Trousse pour les enseignantes et enseignants du collégial. Dossier : Secondaire seulement / Sciences au secondaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Science et technologie",
-"dossier": "Ressources générales",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6885,28 +6448,6 @@
 ],
 "contenus": [
 "Exercices interactifs ou en ligne"
-]
-},
-{
-"id": "fav-302",
-"titre": "Collège numérique (Côte d'Ivoire)",
-"url": "https://college-ci.online/",
-"type": "Cours en ligne",
-"description": "Favori : CÔTE D'IVOIRE Collège Numérique. Dossier : Secondaire seulement.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Ressources multidisciplinaires",
-"dossier": "Plateformes",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6999,7 +6540,7 @@
 {
 "id": "fav-307",
 "titre": "Cours (Marie de Charlevoix)",
-"url": "https://mariedecharlevoix.com/liste-de-tous-les-cours%F0%9F%98%8D",
+"url": "https://mariedecharlevoix.com/",
 "type": "Cours en ligne",
 "description": "Favori : Cours - Mariedecharlevoix. Dossier : Secondaire seulement.",
 "ajout": "2026-12-16",
@@ -7652,7 +7193,7 @@
 {
 "id": "fav-335",
 "titre": "Grifori (Pikobuz)",
-"url": "https://app.pikobuz.com/",
+"url": "https://app.grifori.com/",
 "type": "Application",
 "description": "Favori : Grifori. Dossier : Pour Primaire ET Secondaire / Pour profs.",
 "ajout": "2026-12-16",
@@ -7992,31 +7533,6 @@
 ]
 },
 {
-"id": "fav-349",
-"titre": "Mon école à la maison (Côte d'Ivoire)",
-"url": "https://ecole-ci.online/",
-"type": "Cours en ligne",
-"description": "Favori : Mon école à la maison. Dossier : Programmes d'éducation à domicile gratuits.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Programmes d'éducation à domicile",
-"dossier": "Programmes complets",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire",
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
 "id": "fav-350",
 "titre": "15 programmes gratuits avec plans quotidiens",
 "url": "https://studyabroadnations.com/fr/programme-scolaire-%C3%A0-domicile-gratuit-avec-plans-de-cours-quotidiens/",
@@ -8117,32 +7633,6 @@
 ]
 },
 {
-"id": "fav-354",
-"titre": "Grille d'évaluation (Institut Tshakapesh)",
-"url": "https://www.tshakapesh.ca/fr/grille-devaluation_132/",
-"type": "Grille",
-"description": "Favori : Grille d'évaluation - Institut Tshakapesh. Dossier : Travail école.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Écriture",
-"sous": "Grilles d'évaluation"
-}
-],
-"cycles": [
-"1er cycle du primaire",
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"PDF à télécharger",
-"Guides et planifications pour le parent"
-]
-},
-{
 "id": "fav-355",
 "titre": "Exercices à imprimer (adhésion)",
 "url": "https://www.exercices-a-imprimer.com/compte-dadherent/paiement-dadhesion/?level=1",
@@ -8236,7 +7726,7 @@
 {
 "id": "fav-360",
 "titre": "Cahiers N.G., gratuités",
-"url": "https://www.cahiersng.com/freebies/page/3/",
+"url": "https://www.cahiersng.com/freebies/",
 "type": "Fiches reproductibles",
 "description": "Favori : — Fiches reproductibles pour enseignant(e)s — Cahiers d'activités N.G.. Dossier : Travail école.",
 "ajout": "2026-12-16",
@@ -8437,7 +7927,7 @@
 {
 "id": "fav-369",
 "titre": "L'ordre seigneurial (classe inversée)",
-"url": "https://histoiregeolesto.weebly.com/chap-1-lordre-seigneurial.html",
+"url": "https://histoiregeolesto.weebly.com/chap-3-lordre-seigneurial.html",
 "type": "Capsules",
 "description": "Favori : Chap. 1: L'ordre seigneurial - La classe inversée. Dossier : Travail école / Histoire et géo secondaire.",
 "ajout": "2026-12-16",
@@ -8624,32 +8114,6 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
-"id": "fav-379",
-"titre": "Sociétés française et canadienne vers 1645 et 1745",
-"url": "https://seduc.cssdd.gouv.qc.ca/prim-us/la-societe-francaise-et-la-societe-canadienne-en-nouvelle-france-de-1645-a-1745/",
-"type": "Site de ressources",
-"description": "Favori : Site de l'univers social au primaireLa société française et la société canadienne en Nouvelle-France de 1645 à 1745 (CD 2) - Site de l'unive. Dossier : Travail école / Univers social primaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Univers social (primaire)",
-"dossier": "Sociétés et périodes",
-"sous": "La société française en Nouvelle-France vers 1645"
-},
-{
-"matiere": "Univers social (primaire)",
-"dossier": "Sociétés et périodes",
-"sous": "La société canadienne en Nouvelle-France vers 1745"
-}
-],
-"cycles": [
-"2e cycle du primaire"
 ],
 "contenus": [
 "Leçons et textes à lire en ligne"
@@ -8872,49 +8336,6 @@
 ]
 },
 {
-"id": "fav-389",
-"titre": "Planifications 1re année",
-"url": "https://seduc.cssdd.gouv.qc.ca/prim-math/planifications/premiere-annee/",
-"type": "Planification",
-"description": "Favori : MathématiquesPremière année - Mathématiques. Dossier : Travail école / Maths primaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Mathématique",
-"dossier": "Évaluation et planification",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire"
-],
-"contenus": [
-"Guides et planifications pour le parent"
-]
-},
-{
-"id": "fav-390",
-"titre": "Madame Blanchette",
-"url": "https://www.madameblanchette.com/",
-"type": "Site de cours",
-"description": "Favori : Les mathématiques au secondaire - Les mathématiques avec Madame Blanchette. Dossier : Travail école / Maths secondaire.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Mathématique",
-"dossier": "Ressources générales",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
-]
-},
-{
 "id": "fav-391",
 "titre": "Guide de l'écrivain (laclasse2delphine)",
 "url": "https://laclasse2delphine.jimdofree.com/production-d-ecrit/guide-de-l-%C3%A9crivain/",
@@ -8955,27 +8376,6 @@
 ],
 "contenus": [
 "Exercices interactifs ou en ligne"
-]
-},
-{
-"id": "fav-393",
-"titre": "Communication orale au 1er cycle",
-"url": "https://seduc.cssdd.gouv.qc.ca/prim-fra/la-communication-orale-au-1er-cycle/",
-"type": "Site de ressources",
-"description": "Favori : Français PrimaireLa communication orale au 1er cycle - Français Primaire. Dossier : Travail école / Français primaire / 1er cycle.",
-"ajout": "2026-12-16",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Communication orale",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du primaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -9715,29 +9115,6 @@
 ]
 },
 {
-"id": "fav2-007",
-"titre": "Cours d'anglais gratuits en PDF",
-"url": "https://anglais-pdf.com/cours-anglais-pdf-gratuit/",
-"type": "Cours PDF",
-"description": "Favori : Cours d’anglais gratuits en PDF – Anglais-pdf.com. Dossier : Barre des favoris / Anglais.",
-"ajout": "2026-12-18",
-"classements": [
-{
-"matiere": "Anglais, langue seconde",
-"dossier": "Ressources générales",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"PDF à télécharger",
-"Leçons et textes à lire en ligne"
-]
-},
-{
 "id": "fav2-008",
 "titre": "Listes de vocabulaire anglais en PDF",
 "url": "https://anglais-rapide.fr/liste-vocabulaire-anglais-pdf/",
@@ -9811,28 +9188,6 @@
 ],
 "contenus": [
 "Leçons et textes à lire en ligne"
-]
-},
-{
-"id": "fav2-029",
-"titre": "Fiches méthodologiques et concepts (S. Gilson)",
-"url": "http://www.stephanegilson.be/perso_sg/05_fiches/index.htm",
-"type": "Fiches",
-"description": "Favori : Fiches méthodologiques et concepts. Dossier : Other Bookmarks / apprentissage, connaissances variés.",
-"ajout": "2026-12-18",
-"classements": [
-{
-"matiere": "Outils et formation pour l'enseignant",
-"dossier": "Méthodes de travail",
-"sous": ""
-}
-],
-"cycles": [
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"PDF à télécharger"
 ]
 },
 {
@@ -10165,30 +9520,6 @@
 ],
 "contenus": [
 "Guides et planifications pour le parent"
-]
-},
-{
-"id": "fav4-003",
-"titre": "Évaluer une source (Faire une recherche, M. Mottet)",
-"url": "https://www.faireunerecherche.fse.ulaval.ca/ressources/activites/evaluer/",
-"type": "Activité",
-"description": "Favori : 4. Évaluer une source - Martine Mottet. Dossier : Barre de favoris / Barre de favoris / Travail école / Français primaire.",
-"ajout": "2026-12-18",
-"classements": [
-{
-"matiere": "Français, langue d'enseignement",
-"dossier": "Lecture",
-"sous": "Recherche d'information"
-}
-],
-"cycles": [
-"2e cycle du primaire",
-"3e cycle du primaire",
-"1er cycle du secondaire",
-"2e cycle du secondaire"
-],
-"contenus": [
-"Leçons et textes à lire en ligne"
 ]
 },
 {
