@@ -31,7 +31,7 @@ input[type=search]{flex:1 1 240px}
 #fm{flex:0 1 280px}
 .row2{margin-top:10px}.row2 label{display:flex;flex-direction:column;gap:3px;font:700 13px Nunito;color:var(--soft);flex:1 1 260px;min-width:0}.row2 select{width:100%;font:400 15px inherit;color:var(--ink,#13203f)}.row2 select:disabled{opacity:.6}#fd option.l2{padding-left:14px}
 .reset{align-self:flex-end}
-body.parent .kchips{display:none}
+.kchips{display:none}
 button,.btn{min-height:44px;padding:8px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:700;display:inline-flex;align-items:center}
 .pri{background:var(--red);color:#fff}
 .sec{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
@@ -75,8 +75,7 @@ legend{font-weight:700;font-size:14px;padding:0 4px}
 @media(max-width:600px){.cl{grid-template-columns:1fr 1fr}.cl select{grid-column:1/-1}}
 .err{color:var(--red);font-weight:700;min-height:1em;margin:0}
 .tools{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
-.how{display:none}
-body.parent .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:18px 0 4px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin:18px 0 4px}
 .how div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .how b{display:flex;align-items:center;gap:8px;font:800 18px/1.2 "Baloo 2"}
 .how b i{font-style:normal;background:var(--blue);color:#fff;border-radius:999px;width:28px;height:28px;display:inline-grid;place-items:center;font-size:15px;flex:none}
@@ -88,15 +87,14 @@ details.dos.perso{background:color-mix(in srgb,var(--hl) 16%,var(--bg));border-c
 details.dos.perso>summary::after{content:"Sur cet appareil seulement";font:600 13px Nunito;color:var(--soft);margin-left:auto}
 .mine{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--minec);background:var(--mineb);border-radius:6px;padding:2px 8px;align-self:flex-start}
 
-body.parent .kicker{display:inline-block;background:var(--teal);color:#10282e;font-weight:800;border-radius:999px;padding:2px 12px;font-size:14px;margin-bottom:8px}
-.kicker{display:none}
+.kicker{display:inline-block;background:var(--teal);color:#10282e;font-weight:800;border-radius:999px;padding:2px 12px;font-size:14px;margin-bottom:8px}
 #e_mw{display:none}body.parent #e_mw{display:grid}body.parent .adm{display:none}
 @media(max-width:700px){.bar{position:static}.row>*{flex:1 1 100%}#fm{flex:1 1 100%}.tools{margin-left:0;width:100%}.tools>*{flex:1 1 auto;justify-content:center}.pri{justify-content:center}.row2 label{flex:1 1 100%}.reset{width:100%;justify-content:center}
 #fc{gap:5px}#fc .chip{font-size:13px;padding:3px 10px;min-height:34px}.tools>*{flex:1 1 40%;font-size:14px;padding:8px 10px}
-header{padding:14px 0 12px}header p{font-size:15px;line-height:1.45}h1{font-size:30px}body.parent .kicker{font-size:13px;margin-bottom:4px}
-body.parent .how{grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.how div{padding:10px}.how b{font-size:15px;gap:6px}.how b i{width:22px;height:22px;font-size:13px}.how p{font-size:13px;line-height:1.4}
+header{padding:14px 0 12px}header p{font-size:15px;line-height:1.45}h1{font-size:30px}.kicker{font-size:13px;margin-bottom:4px}
+.how{grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.how div{padding:10px}.how b{font-size:15px;gap:6px}.how b i{width:22px;height:22px;font-size:13px}.how p{font-size:13px;line-height:1.4}
 h2{font-size:22px}h2.mat .ic{font-size:24px}details.dos>summary{font-size:16px;padding:10px 12px}details.dos>div{padding:0 10px 12px}details.dos.perso>summary::after{display:none}.stats{gap:16px}.stats b{font-size:24px}.w{padding:0 12px}}
-@media(min-width:701px) and (max-width:1000px){body.parent .how{grid-template-columns:1fr 1fr}}
+@media(min-width:701px) and (max-width:1000px){.how{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){details.dos>summary::before{transition:none}}
 </style>
 </head>
@@ -104,7 +102,7 @@ h2{font-size:22px}h2.mat .ic{font-size:24px}details.dos>summary{font-size:16px;p
 <header><div class="w hd">
 <img class="logo" src="logo.jpg" alt="Blog La Belle-Mère, École à la maison" width="849" height="315">
 <div>
-<span class="kicker">Pour les parents-éducateurs</span>
+<span class="kicker" id="kick">Pour les parents-éducateurs</span>
 <h1 id="h1">Mes sites éducatifs</h1>
 <p id="sub">Classés par cycle, par matière et par dossier, du préscolaire au 2e cycle du secondaire (PFEQ). Un site peut être rangé dans plusieurs matières.</p>
 <div class="stats" id="stats"></div>
@@ -125,7 +123,7 @@ h2{font-size:22px}h2.mat .ic{font-size:24px}details.dos>summary{font-size:16px;p
 <div><b><i>1</i>Choisissez le cycle</b><p>Cliquez sur le cycle de votre enfant pour ne garder que les sites qui lui conviennent.</p></div>
 <div><b><i>2</i>Ouvrez une matière</b><p>Choisissez une matière, puis un dossier ou sous-dossier dans le menu déroulant (classés selon le programme québécois).</p></div>
 <div><b><i>3</i>Filtrez par contenu</b><p>Menu « Type de ressource » : vidéos, jeux, exercices en ligne, PDF… choisissez ce que vous cherchez.</p></div>
-<div><b><i>4</i>Ajoutez vos sites</b><p>Vos sites vont dans « Mes sites personnels » de chaque matière. Ils restent sur votre appareil seulement.</p></div>
+<div><b><i>4</i>Ajoutez vos sites</b><p id="step4">Vos sites vont dans « Mes sites personnels » de chaque matière. Ils restent sur votre appareil seulement.</p></div>
 </section><div id="list"><p class="note">Chargement des sites…</p></div></main>
 
 <dialog id="dlg"><form class="f" id="frm">
@@ -264,7 +262,7 @@ function localStore(){try{over=JSON.parse(localStorage.getItem("mes-sites-modifs
  const save=()=>{try{localStorage.setItem("mes-sites-modifs",JSON.stringify(over))}catch(e){}};
  return{set:async(id,v)=>{over[id]=v;save();merge()}}}
 fetch("sites.json").then(r=>r.json()).then(a=>{base=Array.isArray(a)?a:[];merge()}).catch(()=>{$("list").innerHTML='<p class="note">Impossible de charger la liste des sites.</p>'});
-if(!ADMIN){document.body.classList.add("parent");document.title="Ressources éducatives pour l’école à la maison";$("h1").textContent="Ressources éducatives";$("sub").textContent="Une sélection de sites gratuits et de qualité, classés selon le programme québécois, du préscolaire au secondaire. Choisissez un cycle, une matière, puis ouvrez les dossiers.";$("add").textContent="+ Ajouter mon site";store=persoStore()}else store=localStore();merge();
+if(!ADMIN){document.body.classList.add("parent");document.title="Ressources éducatives pour l’école à la maison";$("h1").textContent="Ressources éducatives";$("sub").textContent="Une sélection de sites gratuits et de qualité, classés selon le programme québécois, du préscolaire au secondaire. Choisissez un cycle, une matière, puis ouvrez les dossiers.";$("add").textContent="+ Ajouter mon site";store=persoStore()}else{document.title="Mes sites éducatifs – ma page";$("kick").textContent="Ma page personnelle";$("h1").textContent="Ressources éducatives";$("sub").textContent="Ma sélection de sites classés selon le programme québécois, du préscolaire au secondaire. Ici, je peux ajouter, modifier ou retirer n’importe quel site.";$("step4").textContent="Bouton « + Ajouter un site », puis « Modifier » ou « Retirer » sur chaque fiche.";store=localStore()}merge();
 const cu=window.claude&&window.claude.use;
 if(cu)window.claude.use("db").then(db=>{if(!db)return;$("tools").innerHTML="";over={};
  store={set:async(id,v)=>db.doc("sites/"+id).set(v)};
