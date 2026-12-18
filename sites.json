@@ -16,6 +16,9 @@
 "cycles": [
 "Préscolaire",
 "1er cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -37,6 +40,10 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Payant ou abonnement"
 ]
 },
 {
@@ -60,6 +67,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Payant ou abonnement"
 ]
 },
 {
@@ -79,6 +90,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -98,6 +112,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -117,6 +134,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -137,6 +157,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -158,6 +181,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -176,6 +202,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -194,6 +223,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -217,6 +249,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -240,6 +275,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -263,6 +301,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -283,6 +324,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Payant ou abonnement"
 ]
 },
 {
@@ -305,6 +350,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Payant ou abonnement"
 ]
 },
 {
@@ -326,6 +375,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Payant ou abonnement"
 ]
 },
 {
@@ -347,6 +400,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -370,6 +426,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -392,6 +451,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -414,6 +476,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -437,6 +502,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -458,6 +527,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -480,6 +553,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -506,6 +582,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -532,6 +611,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -553,6 +635,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -577,6 +662,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -604,6 +692,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -625,6 +716,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -647,6 +742,11 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -667,6 +767,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -692,6 +795,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -714,6 +820,11 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -733,6 +844,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -754,6 +869,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -775,6 +893,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -796,6 +918,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -817,6 +942,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -837,6 +965,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -856,6 +987,9 @@
 "cycles": [
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -875,6 +1009,9 @@
 "cycles": [
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -894,6 +1031,9 @@
 "cycles": [
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -917,6 +1057,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -935,6 +1078,10 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -955,6 +1102,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -974,6 +1124,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -994,6 +1147,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -1012,6 +1168,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -1031,6 +1190,9 @@
 "cycles": [
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -1051,6 +1213,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -1075,6 +1241,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1099,6 +1268,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1117,6 +1289,9 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -1136,6 +1311,10 @@
 "cycles": [
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Autres documents à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1154,6 +1333,10 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -1172,6 +1355,9 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1191,6 +1377,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -1217,6 +1406,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1239,6 +1431,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -1261,6 +1457,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1281,6 +1481,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1309,6 +1512,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1331,6 +1537,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1353,6 +1562,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -1375,6 +1587,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -1395,6 +1610,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -1416,6 +1634,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -1435,6 +1656,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -1461,6 +1685,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -1482,6 +1709,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -1503,6 +1734,10 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -1522,6 +1757,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -1541,6 +1779,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -1560,6 +1801,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -1580,6 +1824,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -1600,6 +1847,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -1620,6 +1870,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -1639,6 +1893,10 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -1658,6 +1916,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -1678,6 +1939,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Jeux en ligne"
 ]
 },
 {
@@ -1697,6 +1962,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1719,6 +1987,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -1740,6 +2011,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -1760,6 +2034,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -1782,6 +2060,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -1804,6 +2085,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1824,6 +2108,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -1845,6 +2132,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -1866,6 +2156,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1887,6 +2180,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -1909,6 +2206,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -1931,6 +2231,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -1950,6 +2253,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -1969,6 +2275,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -1993,6 +2302,10 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2013,6 +2326,11 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Audios",
+"Jeux en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2033,6 +2351,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -2051,6 +2372,10 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -2069,6 +2394,10 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2089,6 +2418,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -2108,6 +2440,9 @@
 "cycles": [
 "Préscolaire",
 "1er cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -2126,6 +2461,9 @@
 ],
 "cycles": [
 "Préscolaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2145,6 +2483,10 @@
 "cycles": [
 "Préscolaire",
 "1er cycle du primaire"
+],
+"contenus": [
+"Vidéos",
+"Audios"
 ]
 },
 {
@@ -2163,6 +2505,9 @@
 ],
 "cycles": [
 "Préscolaire"
+],
+"contenus": [
+"Autres documents à télécharger"
 ]
 },
 {
@@ -2181,6 +2526,10 @@
 ],
 "cycles": [
 "Préscolaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2199,6 +2548,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2217,6 +2569,9 @@
 ],
 "cycles": [
 "Préscolaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -2236,6 +2591,10 @@
 "cycles": [
 "Préscolaire",
 "1er cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2258,6 +2617,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2279,6 +2641,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -2297,6 +2663,10 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2315,6 +2685,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2333,6 +2706,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2351,6 +2727,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -2371,6 +2750,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -2389,6 +2771,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2408,6 +2793,10 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -2426,6 +2815,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2444,6 +2836,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2467,6 +2862,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2487,6 +2885,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -2509,6 +2910,11 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -2528,6 +2934,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2551,6 +2960,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Autres documents à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -2573,6 +2986,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -2608,6 +3024,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2628,6 +3047,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2647,6 +3069,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Autres documents à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2667,6 +3093,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2686,6 +3116,10 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2709,6 +3143,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -2728,6 +3165,10 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Audios",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -2746,6 +3187,10 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"Vidéos",
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -2768,6 +3213,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -2791,6 +3239,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2811,6 +3262,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -2829,6 +3283,9 @@
 ],
 "cycles": [
 "2e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -2852,6 +3309,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2875,6 +3336,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2898,6 +3362,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2921,6 +3389,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -2941,6 +3413,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -2964,6 +3440,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -2987,6 +3466,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3007,6 +3489,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3030,6 +3515,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -3053,6 +3541,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Autres documents à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -3075,6 +3567,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3097,6 +3593,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -3118,6 +3617,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3140,6 +3643,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3164,6 +3670,10 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -3183,6 +3693,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3203,6 +3716,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -3222,6 +3738,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3241,6 +3760,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3260,6 +3782,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -3279,6 +3804,10 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Autres documents à télécharger"
 ]
 },
 {
@@ -3297,6 +3826,9 @@
 ],
 "cycles": [
 "2e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -3316,6 +3848,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -3342,6 +3877,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -3361,6 +3900,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -3380,6 +3922,10 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -3400,6 +3946,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3420,6 +3969,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Jeux en ligne"
 ]
 },
 {
@@ -3438,6 +3991,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3456,6 +4012,11 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Autres documents à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3475,6 +4036,10 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3495,6 +4060,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3519,6 +4087,10 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3537,6 +4109,9 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3555,6 +4130,10 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3575,6 +4154,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3595,6 +4177,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3615,6 +4201,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Vidéos",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3634,6 +4224,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -3654,6 +4247,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -3674,6 +4270,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -3694,6 +4294,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3714,6 +4317,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -3734,6 +4340,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -3759,6 +4368,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3782,6 +4394,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3802,6 +4417,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -3822,6 +4440,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -3841,6 +4462,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -3861,6 +4485,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -3880,6 +4507,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -3900,6 +4530,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -3918,6 +4551,9 @@
 ],
 "cycles": [
 "2e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3936,6 +4572,9 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3954,6 +4593,9 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3972,6 +4614,9 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -3991,6 +4636,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -4009,6 +4657,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4029,6 +4680,9 @@
 "Préscolaire",
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Audios"
 ]
 },
 {
@@ -4048,6 +4702,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4067,6 +4724,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4086,6 +4746,9 @@
 "cycles": [
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4106,6 +4769,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Audios"
 ]
 },
 {
@@ -4126,6 +4792,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -4144,6 +4813,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -4164,6 +4836,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4183,6 +4858,11 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne",
+"PDF à télécharger",
+"Payant ou abonnement"
 ]
 },
 {
@@ -4201,6 +4881,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4226,6 +4909,10 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -4251,6 +4938,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -4271,6 +4961,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -4289,6 +4983,9 @@
 ],
 "cycles": [
 "2e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -4309,6 +5006,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4327,6 +5027,9 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -4345,6 +5048,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -4368,6 +5074,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -4391,6 +5100,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -4414,6 +5126,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4443,6 +5158,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4462,6 +5180,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4480,6 +5201,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -4499,6 +5223,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -4520,6 +5247,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -4540,6 +5270,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -4560,6 +5294,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4579,6 +5316,10 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -4600,6 +5341,10 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -4623,6 +5368,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -4643,6 +5391,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4661,6 +5412,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -4679,6 +5433,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -4701,6 +5458,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -4719,6 +5479,10 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4738,6 +5502,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4756,6 +5523,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4774,6 +5544,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4792,6 +5565,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4810,6 +5586,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4828,6 +5607,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -4846,6 +5628,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -4864,6 +5649,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -4884,6 +5672,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -4907,6 +5698,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4925,6 +5719,10 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -4949,6 +5747,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4973,6 +5774,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -4991,6 +5795,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5015,6 +5822,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5034,6 +5845,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Payant ou abonnement"
 ]
 },
 {
@@ -5052,6 +5867,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Autres documents à télécharger"
 ]
 },
 {
@@ -5070,6 +5888,11 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Jeux en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5088,6 +5911,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5112,6 +5938,10 @@
 "cycles": [
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5131,6 +5961,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -5149,6 +5982,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5167,6 +6003,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5185,6 +6024,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5206,6 +6048,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -5224,6 +6069,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5242,6 +6090,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5270,6 +6121,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5288,6 +6142,10 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5306,6 +6164,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -5324,6 +6185,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5342,6 +6206,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5361,6 +6228,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5379,6 +6250,9 @@
 ],
 "cycles": [
 "2e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -5398,6 +6272,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5417,6 +6294,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -5435,6 +6316,10 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -5453,6 +6338,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5475,6 +6363,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -5495,6 +6387,10 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5514,6 +6410,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -5534,6 +6433,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -5554,6 +6456,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -5573,6 +6479,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -5593,6 +6502,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -5613,6 +6525,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -5634,6 +6549,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -5654,6 +6572,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -5672,6 +6593,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5690,6 +6614,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5713,6 +6640,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -5731,6 +6661,10 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -5749,6 +6683,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5767,6 +6704,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5785,6 +6725,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5803,6 +6746,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -5825,6 +6771,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5844,6 +6793,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -5863,6 +6816,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -5882,6 +6839,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5903,6 +6863,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5925,6 +6888,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -5944,6 +6910,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -5963,6 +6932,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -5982,6 +6954,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6000,6 +6975,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -6019,6 +6997,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6041,6 +7022,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6064,6 +7048,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6085,6 +7072,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -6106,6 +7096,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -6126,6 +7119,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6146,6 +7142,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6166,6 +7165,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6186,6 +7188,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -6205,6 +7210,10 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -6224,6 +7233,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6244,6 +7257,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -6267,6 +7283,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6290,6 +7309,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6308,6 +7330,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6330,6 +7355,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -6350,6 +7378,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6370,6 +7401,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6392,6 +7427,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -6415,6 +7454,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -6434,6 +7476,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6453,6 +7498,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -6476,6 +7524,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6495,6 +7546,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6518,6 +7572,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6541,6 +7598,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6564,6 +7624,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6587,6 +7650,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -6609,6 +7675,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -6632,6 +7701,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6654,6 +7726,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6677,6 +7753,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6700,6 +7779,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6723,6 +7805,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6746,6 +7831,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6764,6 +7852,9 @@
 ],
 "cycles": [
 "Préscolaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6787,6 +7878,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6806,6 +7900,9 @@
 "cycles": [
 "Préscolaire",
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6824,6 +7921,9 @@
 ],
 "cycles": [
 "Préscolaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6845,6 +7945,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6866,6 +7969,10 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6885,6 +7992,9 @@
 "cycles": [
 "Préscolaire",
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6907,6 +8017,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6930,6 +8043,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -6951,6 +8068,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -6973,6 +8093,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -6994,6 +8117,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -7016,6 +8142,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7036,6 +8166,11 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger",
+"Payant ou abonnement"
 ]
 },
 {
@@ -7054,6 +8189,10 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7073,6 +8212,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7091,6 +8234,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -7112,6 +8258,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -7131,6 +8280,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -7154,6 +8306,10 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7172,6 +8328,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7190,6 +8349,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -7209,6 +8371,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7227,6 +8392,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7245,6 +8413,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7264,6 +8435,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7282,6 +8456,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
 ]
 },
 {
@@ -7300,6 +8477,10 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7318,6 +8499,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7336,6 +8520,10 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7354,6 +8542,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7373,6 +8564,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7391,6 +8585,9 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7411,6 +8608,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7430,6 +8630,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7453,6 +8656,9 @@
 ],
 "cycles": [
 "2e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7472,6 +8678,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7492,6 +8702,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -7512,6 +8725,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7534,6 +8750,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7554,6 +8773,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7576,6 +8798,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7597,6 +8822,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7617,6 +8845,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -7640,6 +8871,10 @@
 ],
 "cycles": [
 "3e cycle du primaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7658,6 +8893,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7677,6 +8915,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7695,6 +8936,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7713,6 +8957,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -7731,6 +8978,9 @@
 ],
 "cycles": [
 "1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7751,6 +9001,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -7771,6 +9025,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -7791,6 +9048,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -7810,6 +9070,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Audios",
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -7830,6 +9094,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -7850,6 +9117,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -7871,6 +9141,10 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent",
+"Payant ou abonnement"
 ]
 },
 {
@@ -7892,6 +9166,10 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Payant ou abonnement"
 ]
 },
 {
@@ -7911,6 +9189,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -7930,6 +9211,11 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Autres documents à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7949,6 +9235,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -7968,6 +9257,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -7987,6 +9279,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8006,6 +9301,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8025,6 +9323,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -8044,6 +9345,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -8067,6 +9371,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -8094,6 +9401,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8113,6 +9424,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Jeux en ligne"
 ]
 },
 {
@@ -8136,6 +9450,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -8159,6 +9476,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -8179,6 +9499,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -8198,6 +9521,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -8217,6 +9543,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8237,6 +9566,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8256,6 +9589,11 @@
 "cycles": [
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
 ]
 },
 {
@@ -8281,6 +9619,10 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8300,6 +9642,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8323,6 +9668,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8342,6 +9690,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
 ]
 },
 {
@@ -8361,6 +9713,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8380,6 +9736,10 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8400,6 +9760,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -8421,6 +9784,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement"
 ]
 },
 {
@@ -8447,6 +9813,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8466,6 +9835,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -8486,6 +9858,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -8505,6 +9880,9 @@
 "cycles": [
 "1er cycle du primaire",
 "2e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -8525,6 +9903,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -8544,6 +9925,9 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
 ]
 },
 {
@@ -8564,6 +9948,11 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger",
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8587,6 +9976,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8606,6 +9998,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
 ]
 },
 {
@@ -8631,6 +10026,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8649,6 +10047,9 @@
 ],
 "cycles": [
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8674,6 +10075,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8693,6 +10097,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8712,6 +10119,9 @@
 "cycles": [
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8733,6 +10143,9 @@
 "2e cycle du primaire",
 "3e cycle du primaire",
 "1er cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8753,6 +10166,9 @@
 "1er cycle du primaire",
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
 ]
 },
 {
@@ -8774,6 +10190,9 @@
 "3e cycle du primaire",
 "1er cycle du secondaire",
 "2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8798,6 +10217,10 @@
 "cycles": [
 "2e cycle du primaire",
 "3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
 ]
 },
 {
@@ -8816,6 +10239,10 @@
 ],
 "cycles": [
 "1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
 ]
 }
 ]
