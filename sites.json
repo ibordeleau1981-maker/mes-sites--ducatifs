@@ -1449,6 +1449,11 @@
 "matiere": "Mathématique",
 "dossier": "Ressources générales",
 "sous": ""
+},
+{
+"matiere": "Mathématique",
+"dossier": "Communiquer (langage mathématique)",
+"sous": ""
 }
 ],
 "cycles": [
@@ -1511,7 +1516,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Tables d'addition et de multiplication"
 }
 ],
 "cycles": [
@@ -1530,7 +1535,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Tables d'addition et de multiplication"
 }
 ],
 "cycles": [
@@ -1588,7 +1593,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Fractions, décimaux et pourcentages"
 }
 ],
 "cycles": [
@@ -1628,7 +1633,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Tables d'addition et de multiplication"
 }
 ],
 "cycles": [
@@ -1647,7 +1652,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Nombres et numération"
 }
 ],
 "cycles": [
@@ -1666,7 +1671,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Opérations"
 }
 ],
 "cycles": [
@@ -1831,7 +1836,7 @@
 "classements": [
 {
 "matiere": "Mathématique",
-"dossier": "Plateformes",
+"dossier": "Outils et plateformes",
 "sous": ""
 }
 ],
@@ -3810,7 +3815,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Opérations"
 }
 ],
 "cycles": [
@@ -3830,7 +3835,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Tables d'addition et de multiplication"
 }
 ],
 "cycles": [
@@ -3848,7 +3853,7 @@
 "classements": [
 {
 "matiere": "Mathématique",
-"dossier": "Résolution de problèmes",
+"dossier": "Résoudre une situation-problème",
 "sous": ""
 }
 ],
@@ -3869,7 +3874,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Nombres et numération"
 }
 ],
 "cycles": [
@@ -3907,7 +3912,7 @@
 "classements": [
 {
 "matiere": "Mathématique",
-"dossier": "Résolution de problèmes",
+"dossier": "Résoudre une situation-problème",
 "sous": ""
 }
 ],
@@ -4470,7 +4475,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Tables d'addition et de multiplication"
 }
 ],
 "cycles": [
@@ -4488,7 +4493,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Opérations"
 }
 ],
 "cycles": [
@@ -4568,7 +4573,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Nombres et numération"
 }
 ],
 "cycles": [
@@ -4586,7 +4591,7 @@
 "classements": [
 {
 "matiere": "Mathématique",
-"dossier": "Outils interactifs",
+"dossier": "Outils et plateformes",
 "sous": ""
 }
 ],
@@ -4709,7 +4714,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Rapports et taux"
 }
 ],
 "cycles": [
@@ -4872,7 +4877,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Opérations"
 }
 ],
 "cycles": [
@@ -6179,7 +6184,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Opérations"
 }
 ],
 "cycles": [
@@ -6217,7 +6222,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Opérations"
 }
 ],
 "cycles": [
@@ -7105,7 +7110,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Nombres et numération"
 }
 ],
 "cycles": [
@@ -7521,7 +7526,7 @@
 "classements": [
 {
 "matiere": "Mathématique",
-"dossier": "Évaluation",
+"dossier": "Évaluation et planification",
 "sous": ""
 }
 ],
@@ -7604,7 +7609,12 @@
 "classements": [
 {
 "matiere": "Mathématique",
-"dossier": "Évaluation",
+"dossier": "Évaluation et planification",
+"sous": ""
+},
+{
+"matiere": "Mathématique",
+"dossier": "Raisonner (raisonnement mathématique)",
 "sous": ""
 }
 ],
@@ -7622,7 +7632,7 @@
 "classements": [
 {
 "matiere": "Mathématique",
-"dossier": "Planification",
+"dossier": "Évaluation et planification",
 "sous": ""
 }
 ],
@@ -7874,8 +7884,8 @@
 "classements": [
 {
 "matiere": "Mathématique",
-"dossier": "Géométrie",
-"sous": ""
+"dossier": "Mesure",
+"sous": "Périmètre et aire"
 }
 ],
 "cycles": [
@@ -8142,7 +8152,7 @@
 {
 "matiere": "Mathématique",
 "dossier": "Arithmétique",
-"sous": ""
+"sous": "Nombres et numération"
 }
 ],
 "cycles": [
