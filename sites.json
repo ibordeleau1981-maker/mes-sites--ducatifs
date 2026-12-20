@@ -9573,6 +9573,2934 @@
 ]
 },
 {
+"id": "doc20-000",
+"titre": "Répertoires de révision en mathématique, primaire (Alloprof)",
+"url": "https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/repertoires-de-revision-mathematique-primai-m1000",
+"type": "Répertoire de révision",
+"description": "Notions du programme québécois année par année, avec fiches, exercices, jeux et vidéos. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Exercices interactifs ou en ligne",
+"Vidéos"
+]
+},
+{
+"id": "doc20-001",
+"titre": "Top notions du 3e cycle du primaire (Alloprof)",
+"url": "https://www.alloprof.qc.ca/fr/eleves/bv/revisions/top-notions-3e-cycle-du-primaire-r2019",
+"type": "Répertoire de révision",
+"description": "Notions à prioriser en 5e et 6e année et idées d'activités concrètes à la maison. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Évaluation et planification",
+"sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
+]
+},
+{
+"id": "doc20-002",
+"titre": "Maths 3e cycle (La Souris Web)",
+"url": "https://www.lasouris-web.org/primaire/signets_5.html",
+"type": "Répertoire de sites",
+"description": "Exercices et jeux gratuits en mathématique pour le 3e cycle (fractions, équivalences). Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Arithmétique",
+"sous": "Fractions, décimaux et pourcentages"
+}
+],
+"cycles": [
+"3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-003",
+"titre": "La Souris Web",
+"url": "https://www.lasouris-web.org/",
+"type": "Répertoire de sites",
+"description": "Outil québécois gratuit pour trouver des sites éducatifs adaptés à l'âge de l'enfant, du préscolaire au secondaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-004",
+"titre": "Jeunes et enseignants (Espace pour la vie)",
+"url": "https://espacepourlavie.ca/jeunes-et-enseignants",
+"type": "Ressources pour l'enseignant",
+"description": "Fiches pédagogiques avant et après la visite, jeu virtuel du Biodôme, animations scolaires gratuites. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent",
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-005",
+"titre": "Sorties scolaires (Espace pour la vie)",
+"url": "https://espacepourlavie.ca/planifier-une-sortie-scolaire",
+"type": "Sortie éducative",
+"description": "Biodôme, Insectarium, Jardin botanique, Planétarium, Biosphère. Animation scolaire gratuite sur réservation, tarifs de groupe dès 15 personnes. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Sorties éducatives et musées",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent",
+"Payant ou abonnement"
+]
+},
+{
+"id": "doc20-006",
+"titre": "Groupes scolaires (Centre des sciences de Montréal)",
+"url": "https://www.centredessciencesdemontreal.com/groupes/groupes-scolaires",
+"type": "Sortie éducative",
+"description": "Ateliers scientifiques alignés sur le programme québécois et expositions interactives. Demander si la subvention pour les écoles s'applique à l'école à la maison. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Sorties éducatives et musées",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent",
+"Payant ou abonnement"
+]
+},
+{
+"id": "doc20-007",
+"titre": "Ressources éducatives gratuites (ONF)",
+"url": "https://blogue.onf.ca/blogue/2020/05/22/lonf-propose-aux-enseignants-des-ressources-dapprentissage-en-ligne-gratuites-selections-secondaire/",
+"type": "Films en ligne",
+"description": "Sélections de films de l'ONF pour l'apprentissage, dont « Une minute de science, s.v.p.! ». Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Vidéos d'enseignement",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
+]
+},
+{
+"id": "doc20-008",
+"titre": "Mystery Science (anglais)",
+"url": "https://mysteryscience.com",
+"type": "Plateforme (abonnement)",
+"description": "Leçons de science pratiques avec vidéos, en anglais. Payant, avec quelques essais gratuits chaque semaine. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+},
+{
+"matiere": "Anglais, langue seconde",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Vidéos",
+"Leçons et textes à lire en ligne",
+"Payant ou abonnement"
+]
+},
+{
+"id": "doc20-009",
+"titre": "Ressources gratuites en sciences : CK-12, PhET, Crash Course, NASA (anglais)",
+"url": "https://homeschoolpicks.com/free-resources/free-science-resources-online/",
+"type": "Liste commentée",
+"description": "Manuels numériques, simulations, vidéos et ressources spatiales gratuites, en anglais. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Vidéos",
+"Outils en ligne (dictionnaires, cartes, générateurs)"
+]
+},
+{
+"id": "doc20-010",
+"titre": "Programme de géographie, histoire et éducation à la citoyenneté, primaire (Québec)",
+"url": "https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/programme-formation-ecole-quebecoise/primaire/geographie-histoire-education-citoyennete",
+"type": "Programme officiel",
+"description": "Programme et outils pédagogiques du ministère : le point de départ en univers social au primaire. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Ressources générales",
+"sous": ""
+},
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Encadrement officiel",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-011",
+"titre": "Répertoire de révision HQC, 4e secondaire (Alloprof)",
+"url": "https://www.alloprof.qc.ca/fr/eleves/bv/histoire/repertoire-de-revision-histoire-du-quebec-et-du-canada-secondaire-4-h1184",
+"type": "Répertoire de révision",
+"description": "Toute la matière de 4e secondaire en MiniRécups : vidéos interactives, résumés et exercice récapitulatif. Utile pour l'épreuve unique. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
+}
+],
+"cycles": [
+"2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Leçons et textes à lire en ligne",
+"Exercices interactifs ou en ligne"
+]
+},
+{
+"id": "doc20-012",
+"titre": "L'histoire en questions, 4e secondaire (BAnQ Éducation)",
+"url": "https://education.banq.qc.ca/secondaire/activites-cles-en-main/lhistoire-en-questions-4e/",
+"type": "Activité clé en main",
+"description": "Activité avec documents d'archives, par périodes et réalités sociales. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
+},
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Compétences",
+"sous": "Interpréter avec la méthode historique"
+}
+],
+"cycles": [
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-013",
+"titre": "Histoire du Québec (ONF)",
+"url": "https://www.onf.ca/sujets/histoire-canada/quebec/",
+"type": "Films en ligne",
+"description": "Films en ligne sur l'histoire du Québec et du Canada, de la Révolution tranquille au Québec contemporain. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Histoire du Québec et du Canada (sec. 3-4)",
+"sous": "Vue d'ensemble"
+}
+],
+"cycles": [
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
+]
+},
+{
+"id": "doc20-014",
+"titre": "Unité d'étude sur le Québec (The Deliberate Mom, anglais)",
+"url": "https://thedeliberatemom.com/homeschool-quebec-unit-study/",
+"type": "Unité d'étude",
+"description": "Activités et lectures historiques sur le Québec, dont la série Our Canadian Girl (Montréal, fin des années 1800). En anglais. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Histoire du Québec et du Canada",
+"sous": ""
+},
+{
+"matiere": "Anglais, langue seconde",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
+]
+},
+{
+"id": "doc20-015",
+"titre": "Homeschool.Today : ressources éducatives (anglais)",
+"url": "https://homeschool.today/education-resources/",
+"type": "Répertoire de ressources",
+"description": "Musées canadiens, visites de fermes, Twinkl canadien et jeux de géographie SeTerra (pays, capitales, cartes). En anglais. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Géographie",
+"sous": ""
+},
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-016",
+"titre": "Littérature jeunesse débutante (Babelio)",
+"url": "https://www.babelio.com/liste/36555/Litterature-jeunesse-Debutante",
+"type": "Liste de lectures",
+"description": "Liste de premiers romans pour les 6 à 7 ans. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Littérature jeunesse et romans"
+}
+],
+"cycles": [
+"1er cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-017",
+"titre": "Littérature jeunesse (BAnQ)",
+"url": "https://www.banq.qc.ca/sujet/litterature-jeunesse",
+"type": "Suggestions de lecture",
+"description": "Meilleurs livres jeunesse québécois de l'année et romans historiques pour ados. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Littérature jeunesse et romans"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-018",
+"titre": "Romans (BAnQ)",
+"url": "https://www.banq.qc.ca/sujet/romans",
+"type": "Suggestions de lecture",
+"description": "Suggestions de romans par genre et classiques québécois. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Littérature jeunesse et romans"
+}
+],
+"cycles": [
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-019",
+"titre": "Livres jeunesse par niveau (Colle à moi)",
+"url": "https://colleamoi.com/blogue/livre-jeunesse/",
+"type": "Suggestions de lecture",
+"description": "Suggestions de livres jeunesse québécois classées par niveau scolaire. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Littérature jeunesse et romans"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
+]
+},
+{
+"id": "doc20-020",
+"titre": "Ressources pédagogiques pour la maison (Colle à moi)",
+"url": "https://colleamoi.com/blogue/ressource-pedagogique-maison/",
+"type": "Blogue de ressources",
+"description": "Ressources pédagogiques pour la maison et lectures par niveau. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Organisation",
+"sous": ""
+},
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
+]
+},
+{
+"id": "doc20-021",
+"titre": "Éducation (Pointe-à-Callière)",
+"url": "https://pacmusee.qc.ca/fr/education/",
+"type": "Sortie éducative",
+"description": "Visite-animation « Ici a été fondée Montréal », formule hybride en ligne et au musée, activités à faire à la maison par niveau. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Sorties éducatives et musées",
+"sous": ""
+},
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Sociétés et périodes",
+"sous": "Vue d'ensemble"
+},
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent",
+"Payant ou abonnement"
+]
+},
+{
+"id": "doc20-022",
+"titre": "Groupes scolaires (Musée McCord Stewart)",
+"url": "https://www.musee-mccord-stewart.ca/fr/groupes/scolaire/primaire/",
+"type": "Sortie éducative",
+"description": "Ateliers primaire et secondaire, visites virtuelles, trousse numérique sur les voix autochtones. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Sorties éducatives et musées",
+"sous": ""
+},
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-023",
+"titre": "Groupes d'école à la maison par région (AQED)",
+"url": "https://www.aqed.qc.ca/soutien/liste-des-groupes-par-region/",
+"type": "Réseau",
+"description": "Trouver d'autres familles pour former un groupe et profiter des tarifs de groupe. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Organisation",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
+]
+},
+{
+"id": "doc20-024",
+"titre": "L'instruction en famille (Profs & Sœurs)",
+"url": "https://profsetsoeurs.com/linstruction-en-famille-ou-lenseignement-a-la-maison/",
+"type": "Article",
+"description": "Modèles de planification, projet d'apprentissage, bilan et portfolio pour l'école à la maison. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Organisation",
+"sous": ""
+},
+{
+"matiere": "Outils et formation pour l'enseignant",
+"dossier": "Planification",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-025",
+"titre": "Ressources favorites pour l'école à la maison (Je suis une maman)",
+"url": "https://www.jesuisunemaman.com/blog/ressources-favorites-pour-ecole-a-la-maison",
+"type": "Article",
+"description": "Sites favoris et activités à imprimer par matière et niveau. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Organisation",
+"sous": ""
+},
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-026",
+"titre": "Ressources éducatives (AQED)",
+"url": "https://sites.google.com/aqed.qc.ca/ressources/accueil",
+"type": "Répertoire de ressources",
+"description": "Répertoire par étiquettes : histoire, géographie, jeux éducatifs, français. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+},
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Organisation",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-027",
+"titre": "Sites internet pour l'instruction en famille (Vivre en famille)",
+"url": "https://vivreenfamille.org/ief/sites-internet-instruction-en-famille/",
+"type": "Article",
+"description": "Idées de sites et packs hebdomadaires (Pass Éducation). Basé sur le programme français, pas aligné sur le Québec. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-028",
+"titre": "Homeschooling in Quebec (Schoolio, anglais)",
+"url": "https://schoolio.com/homeschooling-in-quebec/",
+"type": "Article",
+"description": "Cadre légal, choix de programme et sorties éducatives au Québec. En anglais. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Encadrement officiel",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
+]
+},
+{
+"id": "doc20-029",
+"titre": "Canadian Homeschool Laws: Quebec (The Canadian Homeschooler, anglais)",
+"url": "https://thecanadianhomeschooler.com/canadian-homeschool-laws-quebec/",
+"type": "Article",
+"description": "Lois québécoises et questions de familles de Montréal. En anglais. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Encadrement officiel",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Guides et planifications pour le parent"
+]
+},
+{
+"id": "doc20-030",
+"titre": "Home Schooling (EMSB, anglais)",
+"url": "https://www.emsb.qc.ca/emsb/services/central-services/home-schooling",
+"type": "Ressources pour l'enseignant",
+"description": "Modules d'apprentissage pour le primaire alignés sur le programme québécois, pour débuter l'école à la maison. En anglais. Source : Document « Ressources pour l'école à la maison au Québec ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Programmes d'éducation à domicile",
+"dossier": "Encadrement officiel",
+"sous": ""
+},
+{
+"matiere": "Anglais, langue seconde",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Guides et planifications pour le parent",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-031",
+"titre": "Jeux Pedago",
+"url": "https://www.jeuxpedago.com/jeux-CM2-jeux-ecole-_pageid308.html",
+"type": "Jeux en ligne",
+"description": "Jeux et exercices en ligne en mathématique, français, histoire-géographie, anglais et sciences. Astuce : choisir le niveau CM2 pour voir toute la liste. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Jeux éducatifs",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Exercices interactifs ou en ligne"
+]
+},
+{
+"id": "doc20-032",
+"titre": "IEDUCATIF",
+"url": "https://jeux.ieducatif.fr/jeux-educatifs/jeux-cm2/",
+"type": "Jeux en ligne",
+"description": "Centaines de mini-jeux éducatifs dans les matières scolaires, dès 3 ans. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Jeux éducatifs",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-033",
+"titre": "Manuels du primaire (BiblioDZ)",
+"url": "https://bibliodz.net/manuels-primaire/",
+"type": "Bibliothèque numérique",
+"description": "Manuels scolaires du primaire classés par niveau, en accès libre, à lire en ligne ou à télécharger. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Bibliothèques numériques",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-034",
+"titre": "Traces (Outillée)",
+"url": "https://traces.outillee.com/activites/",
+"type": "Jeux en ligne",
+"description": "Jeux éducatifs gratuits en univers social, français, mathématique et science, liés à la Progression des apprentissages du Québec. Pensé pour l'école à la maison, sans compte. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Jeux éducatifs",
+"sous": ""
+},
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Exercices interactifs ou en ligne"
+]
+},
+{
+"id": "doc20-035",
+"titre": "L'instit",
+"url": "https://www.linstit.com/exercices-maths-francais-accueil.html",
+"type": "Exercices en ligne",
+"description": "Exercices pour le primaire dans toutes les matières, gratuits et payants. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Payant ou abonnement"
+]
+},
+{
+"id": "doc20-036",
+"titre": "Pepit",
+"url": "https://www.pepit.be/index.html",
+"type": "Exercices en ligne",
+"description": "Exercices en ligne de la maternelle jusqu'à 12 ans. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Jeux éducatifs",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-037",
+"titre": "Lutin Bazar",
+"url": "https://lutinbazar.fr/",
+"type": "Blogue de ressources",
+"description": "Ressources pédagogiques gratuites et variées, du CP au CE2 (1re à 3e année). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-038",
+"titre": "CHDécole",
+"url": "https://chdecole.ch/wordpress/",
+"type": "Fiches à imprimer",
+"description": "Fiches à imprimer gratuites dans toutes les matières, y compris les arts et la motricité. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-039",
+"titre": "Préparations (Enseignons.be)",
+"url": "https://www.enseignons.be/preparations/",
+"type": "Banque de ressources",
+"description": "Bibliothèque belge de ressources partagées par des enseignants, à chercher par année, cours ou mots-clés. Programme belge. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+},
+{
+"matiere": "Outils et formation pour l'enseignant",
+"dossier": "Planification",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-040",
+"titre": "Jeuxtravaillenligne",
+"url": "https://jeuxtravaillenligne.fr/",
+"type": "Répertoire de jeux",
+"description": "Blogue d'enseignant qui recense des jeux en ligne par compétences : français, mathématique, anglais, logique, culture générale et maternelle. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Jeux éducatifs",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-041",
+"titre": "Clicouweb",
+"url": "https://clicouweb.net/",
+"type": "Répertoire de sites",
+"description": "Répertoire de sites éducatifs pour la maternelle et le début du primaire. Le site annonce sa fermeture et renvoie vers PragmAppli.fr. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Jeux éducatifs",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Exercices interactifs ou en ligne"
+]
+},
+{
+"id": "doc20-042",
+"titre": "Prim à bord (Éduscol)",
+"url": "https://primabord.eduscol.education.fr/",
+"type": "Portail pour l'enseignant",
+"description": "Portail du ministère français pour les enseignants du primaire : scénarios pédagogiques et répertoire de sites numériques par domaine. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Outils et formation pour l'enseignant",
+"dossier": "Outils numériques",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Guides et planifications pour le parent"
+]
+},
+{
+"id": "doc20-043",
+"titre": "Stepfan",
+"url": "https://stepfan.net/",
+"type": "Répertoire de sites",
+"description": "Portail et annuaire de ressources pour l'école primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-044",
+"titre": "Scalpa",
+"url": "https://scalpa.info/index.php",
+"type": "Exercices en ligne",
+"description": "Ressources et exercices gratuits pour le primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
+]
+},
+{
+"id": "doc20-045",
+"titre": "Les coccinelles",
+"url": "https://www.les-coccinelles.fr/",
+"type": "Fiches à imprimer",
+"description": "Fiches d'exercices du préscolaire au CE2 (3e année). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+},
+{
+"matiere": "Éducation préscolaire",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-046",
+"titre": "Ipotam Tam",
+"url": "https://ipotame.blogspot.com/",
+"type": "Activités",
+"description": "Activités pour les enfants de 5 à 10 ans. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-047",
+"titre": "La classe de Delphine",
+"url": "https://laclasse2delphine.jimdofree.com/",
+"type": "Blogue de ressources",
+"description": "Ressources pour le cycle 3 français (5e année à 1re secondaire). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-048",
+"titre": "Pour la classe",
+"url": "https://pourlaclasse.jimdofree.com/",
+"type": "Ressources pour l'enseignant",
+"description": "Ressources pédagogiques du CP au CM2, surtout pour les enseignants. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-049",
+"titre": "Zaubette",
+"url": "https://www.zaubette.fr/",
+"type": "Blogue de ressources",
+"description": "Ressources pour la maternelle, le CP et le CE1. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+},
+{
+"matiere": "Éducation préscolaire",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-050",
+"titre": "Gammes de lecture CM2 (Lala aime sa classe)",
+"url": "https://lalaaimesaclasse.fr/des-gammes-de-lecture-pour-le-cm2",
+"type": "Fiches",
+"description": "Gammes de lecture, cartes mentales et ressources en anglais pour le CM2 (5e et 6e année). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Fluidité de lecture"
+}
+],
+"cycles": [
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-051",
+"titre": "Instit 90 (école Jean-Jaurès)",
+"url": "https://sylvain.obholtz.free.fr/index_m.html",
+"type": "Répertoire d'exercices",
+"description": "Site d'une école de Belfort avec un annuaire d'exercices en ligne. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
+]
+},
+{
+"id": "doc20-052",
+"titre": "Le blog du cancre",
+"url": "https://leblogducancre.com/",
+"type": "Blogue de ressources",
+"description": "Ressources variées pour l'école. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-053",
+"titre": "Mon cartable du net",
+"url": "https://moncartabledunet.fr/index.html",
+"type": "Site de ressources",
+"description": "Site de partage de ressources pédagogiques. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-054",
+"titre": "Carpediem Education",
+"url": "https://carpediem-education.fr/",
+"type": "Site de ressources",
+"description": "Plus de 80 ressources pédagogiques gratuites, ainsi que des lapbooks, carnets et jeux payants. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Payant ou abonnement"
+]
+},
+{
+"id": "doc20-055",
+"titre": "Souris grise (guide des applis)",
+"url": "https://webzine.souris-grise.fr",
+"type": "Guide des applications",
+"description": "Magazine qui présente les meilleures applications et ressources numériques pour enfants. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Outils et formation pour l'enseignant",
+"dossier": "Outils numériques",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-056",
+"titre": "Manuels anciens",
+"url": "https://manuelsanciens.blogspot.com/",
+"type": "Bibliothèque numérique",
+"description": "Manuels anciens scannés, à consulter gratuitement en ligne. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Bibliothèques numériques",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-057",
+"titre": "Ortholud",
+"url": "https://www.ortholud.com/index.html",
+"type": "Exercices en ligne",
+"description": "Jeux et exercices gratuits en français. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Grammaire",
+"sous": "Jeux de langue"
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Écriture",
+"sous": "Orthographe d'usage et dictées"
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-058",
+"titre": "Chemins Faisant",
+"url": "https://cheminsfaisant.fr/",
+"type": "Fiches",
+"description": "Fiches et exercices gratuits en français et en mathématique, pour la 5e année et au-delà. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Ressources générales",
+"sous": ""
+},
+{
+"matiere": "Mathématique",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger",
+"Exercices interactifs ou en ligne"
+]
+},
+{
+"id": "doc20-059",
+"titre": "Générateur de conjugaison (MiCetF)",
+"url": "https://micetf.fr/conjugaison/",
+"type": "Générateur",
+"description": "Générateur de fiches de conjugaison, parmi plus de 100 outils gratuits pour le primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Conjugaison",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-060",
+"titre": "La dictée",
+"url": "https://www.ladictee.fr/",
+"type": "Fiches de lecture",
+"description": "Fiches de lecture gratuites autour d'œuvres de littérature jeunesse. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Littérature jeunesse et romans"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-061",
+"titre": "Cartes des contes (PDF)",
+"url": "https://drici.mehdi.free.fr/documents_2006/cartes_contes.pdf",
+"type": "PDF",
+"description": "Cartes à imprimer pour imaginer et construire des histoires à partir de contes. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Écriture",
+"sous": "Écriture par type de texte › Narratif"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-062",
+"titre": "Jogging d'écriture (cartes PDF)",
+"url": "https://ekladata.com/laclassedezazou.eklablog.com/perso/francais/jogging%20d-ecriture-cartes.pdf",
+"type": "PDF",
+"description": "Jeu de cartes à imprimer avec de courtes idées d'écriture. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Écriture",
+"sous": "Démarche (planifier, rédiger, réviser)"
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-063",
+"titre": "Rallye écriture (cartes PDF)",
+"url": "https://ekladata.com/charivari.eklablog.com/perso/rallye%20ecriture.pdf",
+"type": "PDF",
+"description": "Cartes à imprimer avec des idées et des conseils pour commencer à écrire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Écriture",
+"sous": "Démarche (planifier, rédiger, réviser)"
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-064",
+"titre": "Dés pour raconter des histoires (PDF)",
+"url": "https://ekladata.com/o17o7O8JB-nELoNLyzqX9wKaRqY.pdf",
+"type": "PDF",
+"description": "Dés à monter soi-même, avec des personnages et des lieux, pour lancer un récit. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Écriture",
+"sous": "Écriture par type de texte › Narratif"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-065",
+"titre": "À tous les vents (Bibliothèque électronique du Québec)",
+"url": "https://beq.ebooksgratuits.com/vents/",
+"type": "Livres numériques",
+"description": "Lectures gratuites en PDF, collection À tous les vents. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Littérature jeunesse et romans"
+},
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Bibliothèques numériques",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-066",
+"titre": "Littérature audio",
+"url": "https://www.litteratureaudio.com/",
+"type": "Livres audio",
+"description": "Livres audio gratuits en ligne. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Littérature jeunesse et romans"
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Audios"
+]
+},
+{
+"id": "doc20-067",
+"titre": "CALCULATICE",
+"url": "https://calculatice.ac-lille.fr/exercices/",
+"type": "Exercices en ligne",
+"description": "Exercices de mathématique par niveau, par compétence et par difficulté. Conçu par l'Académie de Lille. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Arithmétique",
+"sous": "Opérations"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne"
+]
+},
+{
+"id": "doc20-068",
+"titre": "Défi mathématique",
+"url": "https://defimath.ca/index.html",
+"type": "Cahiers à télécharger",
+"description": "Site québécois : volumes de travail gratuits des professeurs Lyons, très appréciés des familles qui font l'école à la maison. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-069",
+"titre": "Multimaths",
+"url": "https://www.multimaths.net/",
+"type": "Site de ressources",
+"description": "Ressources gratuites en mathématique. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-070",
+"titre": "Mathématiques magiques",
+"url": "https://mathsmagiques.fr/",
+"type": "Site de ressources",
+"description": "Initiation aux mathématiques par la magie et les illusions, avec des histoires et des figures célèbres des mathématiques. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Raisonner (raisonnement mathématique)",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-071",
+"titre": "Math is Fun (anglais)",
+"url": "https://www.mathsisfun.com/index.htm",
+"type": "Site de cours",
+"description": "Site très complet en anglais pour apprendre et pratiquer les mathématiques. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Ressources générales",
+"sous": ""
+},
+{
+"matiere": "Anglais, langue seconde",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"Exercices interactifs ou en ligne",
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-072",
+"titre": "GeoGebra",
+"url": "https://www.geogebra.org/?lang=fr",
+"type": "Outil en ligne",
+"description": "Logiciel de mathématique pour calculer, tracer des courbes, construire des figures, traiter des données et explorer la 3D. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Outils et plateformes",
+"sous": ""
+},
+{
+"matiere": "Mathématique",
+"dossier": "Géométrie",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
+]
+},
+{
+"id": "doc20-073",
+"titre": "Mathenpoche (Sésamath)",
+"url": "https://mathenpoche.sesamath.net/",
+"type": "Exercices en ligne",
+"description": "Manuels et exercices de mathématique gratuits, du début du secondaire à la fin du secondaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Mathématique",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-074",
+"titre": "Wikidébrouillard",
+"url": "https://www.wikidebrouillard.org/wiki/Accueil",
+"type": "Expériences",
+"description": "Encyclopédie collaborative d'expériences scientifiques à faire à la maison. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Démarche scientifique",
+"sous": "Expériences"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-075",
+"titre": "Kézako (Unisciel)",
+"url": "https://kezako.unisciel.fr/category/episodes-video-de-la-serie/",
+"type": "Capsules vidéo",
+"description": "Vidéos ludiques gratuites pour comprendre des notions scientifiques. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos"
+]
+},
+{
+"id": "doc20-076",
+"titre": "Le blob, l'extra-média",
+"url": "https://leblob.fr/",
+"type": "Média scientifique",
+"description": "Média en ligne de culture scientifique (vidéos et articles). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-077",
+"titre": "Leçons de choses",
+"url": "https://leconschoses.blogspot.com/",
+"type": "Site de ressources",
+"description": "Vidéos et anciens manuels scannés de leçons de choses. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Vidéos",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-078",
+"titre": "Frise de l'histoire de la vie (Montessori anonymes)",
+"url": "https://montessorianonymes.blogspot.com/2015/08/la-frise-de-la-vie.html",
+"type": "PDF",
+"description": "Frise chronologique gratuite à imprimer qui retrace l'histoire de la vie sur Terre. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Terre et espace",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-079",
+"titre": "Histoire à la carte",
+"url": "https://www.histoirealacarte.com/",
+"type": "Cartes animées",
+"description": "Plus de 250 cartes animées avec commentaire audio pour comprendre l'histoire. Accès gratuit et payant. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Vidéos",
+"Payant ou abonnement"
+]
+},
+{
+"id": "doc20-080",
+"titre": "Frisechronos",
+"url": "https://www.frisechronos.fr/",
+"type": "Outil en ligne",
+"description": "Frises chronologiques et outil pour en construire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Compétences",
+"sous": "Interpréter avec la méthode historique"
+},
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
+]
+},
+{
+"id": "doc20-081",
+"titre": "Chronologie générale (Inrap)",
+"url": "https://frise-chronologique.inrap.fr/",
+"type": "Outil en ligne",
+"description": "Ligne du temps de près de 800 000 ans, du Paléolithique à aujourd'hui. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Histoire et éducation à la citoyenneté (sec. 1-2)",
+"sous": "Vue d'ensemble"
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)"
+]
+},
+{
+"id": "doc20-082",
+"titre": "L'Histoire par l'image",
+"url": "https://histoire-image.org/",
+"type": "Site de ressources",
+"description": "L'histoire expliquée par l'analyse d'images (œuvres, photos, affiches). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Histoire (secondaire)",
+"dossier": "Compétences",
+"sous": "Interpréter avec la méthode historique"
+}
+],
+"cycles": [
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-083",
+"titre": "Frise complète en histoire (P'tite Muriel)",
+"url": "https://ptitemuriel.eklablog.net/frise-complete-en-histoire-1-a108515610",
+"type": "PDF",
+"description": "Frise chronologique complète en histoire pour le primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Sociétés et périodes",
+"sous": "Vue d'ensemble"
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-084",
+"titre": "Jeux Géographiques",
+"url": "https://www.jeux-geographiques.com",
+"type": "Jeux en ligne",
+"description": "Jeux sur les pays, capitales, drapeaux, villes et fleuves, avec des versions Junior. Version gratuite limitée. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Géographie",
+"sous": ""
+},
+{
+"matiere": "Géographie (secondaire)",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Jeux en ligne",
+"Payant ou abonnement"
+]
+},
+{
+"id": "doc20-085",
+"titre": "d-Maps",
+"url": "https://d-maps.com/index.php?lang=fr",
+"type": "Cartes à imprimer",
+"description": "Fonds de cartes gratuits, cartes muettes et cartes historiques. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Géographie",
+"sous": ""
+},
+{
+"matiere": "Géographie (secondaire)",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-086",
+"titre": "d-Maps : Asie",
+"url": "https://www.d-maps.com/continent.php?num_con=3&lang=fr",
+"type": "Cartes à imprimer",
+"description": "Cartes géographiques gratuites de l'Asie : cartes muettes et vierges, fonds de cartes. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Géographie",
+"sous": ""
+},
+{
+"matiere": "Géographie (secondaire)",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Outils en ligne (dictionnaires, cartes, générateurs)",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-087",
+"titre": "code.org",
+"url": "https://code.org/students",
+"type": "Cours en ligne",
+"description": "Initiation gratuite à la programmation, avec tutoriels d'une heure et cours adaptés à l'âge, dès 4 ans. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Science et technologie",
+"dossier": "Univers technologique",
+"sous": "Programmation"
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Exercices interactifs ou en ligne",
+"Jeux en ligne"
+]
+},
+{
+"id": "doc20-088",
+"titre": "1jour1actu",
+"url": "https://www.1jour1actu.com/",
+"type": "Actualité pour enfants",
+"description": "Vidéos et articles gratuits qui expliquent l'actualité aux enfants. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Textes d'actualité"
+},
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Vidéos d'enseignement",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Vidéos",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-089",
+"titre": "Les petits citoyens",
+"url": "https://lespetitscitoyens.com/",
+"type": "Outils pédagogiques",
+"description": "Outils pour l'éducation civique et citoyenne des enfants de 7 à 11 ans. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Éducation à la citoyenneté",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Leçons et textes à lire en ligne",
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-090",
+"titre": "La classe de Stef",
+"url": "https://www.laclassedestef.fr",
+"type": "Blogue de ressources",
+"description": "Blogue d'enseignante avec exercices et évaluations dans toutes les matières du primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Blogues de maîtresses",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-091",
+"titre": "Mais que fait la maîtresse",
+"url": "https://maisquefaitlamaitresse.com",
+"type": "Blogue de ressources",
+"description": "Blogue d'enseignante avec exercices et évaluations dans toutes les matières du primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Blogues de maîtresses",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-092",
+"titre": "Charivari",
+"url": "https://www.charivarialecole.fr",
+"type": "Blogue de ressources",
+"description": "Blogue d'enseignante avec exercices et évaluations dans toutes les matières du primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Blogues de maîtresses",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-093",
+"titre": "La classe bleue",
+"url": "https://laclassebleue.fr",
+"type": "Blogue de ressources",
+"description": "Blogue d'enseignante avec exercices et évaluations dans toutes les matières du primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Blogues de maîtresses",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-094",
+"titre": "Bout de gomme",
+"url": "https://boutdegomme.fr",
+"type": "Blogue de ressources",
+"description": "Blogue d'enseignante avec exercices et évaluations dans toutes les matières du primaire. Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Blogues de maîtresses",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"PDF à télécharger"
+]
+},
+{
+"id": "doc20-095",
+"titre": "Chouette Entraînement, cahiers d'exercices (LAIA)",
+"url": "https://laia-asso.fr/project/chouette-entrainement-maths-francais-anglais-tous-niveaux/",
+"type": "Livre (fiche LAIA)",
+"description": "Cahiers d'exercices en mathématique, français et anglais qui couvrent tout le programme d'une matière, avec entraînement en ligne. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+}
+],
+"cycles": [
+"Préscolaire",
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-096",
+"titre": "Manuel de découverte du monde (LAIA)",
+"url": "https://laia-asso.fr/project/manuel-de-decouverte-du-monde/",
+"type": "Livre (fiche LAIA)",
+"description": "Manuel sur la découverte du monde au début du primaire : matière, vivant, temps et espace. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-097",
+"titre": "Le français à la découverte de l'histoire-géographie (LAIA)",
+"url": "https://laia-asso.fr/project/le-francais-a-la-decouverte-de-lhistoire-geographie/",
+"type": "Livre (fiche LAIA)",
+"description": "Manuel qui combine histoire-géographie et français. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-098",
+"titre": "Livres documentaires Copain (LAIA)",
+"url": "https://laia-asso.fr/project/livres-documentaires-copain/",
+"type": "Livre (fiche LAIA)",
+"description": "Documentaires illustrés (nature, animaux, sciences, régions...), dès 8 ans, avec la série « Mon premier copain » dès 5 ans. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-099",
+"titre": "La Clé des mots, CP (LAIA)",
+"url": "https://laia-asso.fr/project/la-cle-des-mots-cp/",
+"type": "Livre (fiche LAIA)",
+"description": "Méthode alphabétique de lecture et d'écriture : chaque lettre est associée à une image-clé. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Syllabes simples"
+}
+],
+"cycles": [
+"1er cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-100",
+"titre": "Léo et Léa, méthode de lecture CP, tome 1 (LAIA)",
+"url": "https://laia-asso.fr/project/leo-et-lea-methode-de-lecture-cp-1-de-la-lettre-au-texte/",
+"type": "Livre (fiche LAIA)",
+"description": "Méthode alphabétique de lecture « De la lettre au texte », par deux orthophonistes. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Syllabes simples"
+}
+],
+"cycles": [
+"1er cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-101",
+"titre": "Manuel de français, étude de la langue CM1 (LAIA)",
+"url": "https://laia-asso.fr/project/manuel-de-francais-etude-de-la-langue-cm1/",
+"type": "Livre (fiche LAIA)",
+"description": "Manuel d'étude de la langue selon la pédagogie explicite. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Grammaire",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-102",
+"titre": "Hugo et les rois, mon cahier 1 : je sais conjuguer les verbes (LAIA)",
+"url": "https://laia-asso.fr/project/hugo-et-les-rois-mon-cahier-1-je-sais-conjuguer-les-verbes/",
+"type": "Livre (fiche LAIA)",
+"description": "Cahier parents-enfants avec guide : six ateliers pour repérer les verbes et les conjuguer. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Conjugaison",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-103",
+"titre": "Le voyage d'Edgar, manuel de lecture suivie, tome 1 (LAIA)",
+"url": "https://laia-asso.fr/project/manuel-de-lecture-suivie-le-voyage-dedgar-tome-1-marseille/",
+"type": "Livre (fiche LAIA)",
+"description": "Roman pédagogique : un voyage maritime qui aborde la géographie, les voiliers, la soie, le thé, les abeilles... Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Lecture",
+"sous": "Littérature jeunesse et romans"
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-104",
+"titre": "La grammaire structurante (LAIA)",
+"url": "https://laia-asso.fr/project/la-grammaire-structurante/",
+"type": "Livre (fiche LAIA)",
+"description": "Ouvrage de grammaire qui aborde la langue par la logique et le sens. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Français, langue d'enseignement",
+"dossier": "Grammaire",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-105",
+"titre": "Manuel de mathématiques CP, cours (LAIA)",
+"url": "https://laia-asso.fr/project/manuel-de-mathematiques-cp-cours/",
+"type": "Livre (fiche LAIA)",
+"description": "Manuel de cours selon la méthode de Singapour : modélisation progressive et structurante. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Mathématique",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"1er cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-106",
+"titre": "Mathématiques pour tous (LAIA)",
+"url": "https://laia-asso.fr/project/mathematiques-pour-tous/",
+"type": "Livre (fiche LAIA)",
+"description": "Livre du maître et fiches de jeux : arithmétique, géométrie, algèbre et statistique, pour enfants et adultes. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Mathématique",
+"dossier": "Ressources générales",
+"sous": ""
+}
+],
+"cycles": [
+"3e cycle du primaire",
+"1er cycle du secondaire",
+"2e cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-107",
+"titre": "100 expériences scientifiques (LAIA)",
+"url": "https://laia-asso.fr/project/100-experiences-scientifiques/",
+"type": "Livre (fiche LAIA)",
+"description": "Album de 100 expériences simples et sans danger en physique, chimie et biologie. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Démarche scientifique",
+"sous": "Expériences"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-108",
+"titre": "40 expériences et défis scientifiques pour les petits débrouillards (LAIA)",
+"url": "https://laia-asso.fr/project/40-experiences-defis-scientifiques-pour-les-petits-debrouillards/",
+"type": "Livre (fiche LAIA)",
+"description": "Expériences et défis (volcan, bulles de savon, liquides superposés...) à faire seul ou en famille. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Démarche scientifique",
+"sous": "Expériences"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-109",
+"titre": "MEGA expériences (LAIA)",
+"url": "https://laia-asso.fr/project/mega-experiences/",
+"type": "Livre (fiche LAIA)",
+"description": "Environ 250 expériences avec du matériel courant, dès 6 ans. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Démarche scientifique",
+"sous": "Expériences"
+}
+],
+"cycles": [
+"1er cycle du primaire",
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-110",
+"titre": "Encyclopédie Gallimard jeunesse du ciel et de l'espace (LAIA)",
+"url": "https://laia-asso.fr/project/lencyclopedie-gallimard-jeunesse-du-ciel-et-de-lespace-explorer-et-observer-lunivers/",
+"type": "Livre (fiche LAIA)",
+"description": "Ouvrage illustré sur l'astronomie, la conquête spatiale et l'observation du ciel. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Terre et espace",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-111",
+"titre": "Guides visuels L'Œil Nature (LAIA)",
+"url": "https://laia-asso.fr/project/guides-visuels/",
+"type": "Livre (fiche LAIA)",
+"description": "Guides d'identification en photos : reptiles, insectes, roches, minéraux, arbres, fleurs, étoiles... Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Univers vivant",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire",
+"1er cycle du secondaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
+"id": "doc20-112",
+"titre": "Manuel de géographie (LAIA)",
+"url": "https://laia-asso.fr/project/manuel-de-geographie/",
+"type": "Livre (fiche LAIA)",
+"description": "Manuel centré sur l'étude des cartes, avec leçons, schémas et cartes à compléter. Livre présenté par l'association LAIA (France). Source : Document « Ressources d'apprentissage en ligne gratuites ».",
+"ajout": "2026-12-20",
+"classements": [
+{
+"matiere": "Ressources multidisciplinaires",
+"dossier": "Livres et manuels (LAIA)",
+"sous": ""
+},
+{
+"matiere": "Univers social (primaire)",
+"dossier": "Géographie",
+"sous": ""
+}
+],
+"cycles": [
+"2e cycle du primaire",
+"3e cycle du primaire"
+],
+"contenus": [
+"Payant ou abonnement",
+"Leçons et textes à lire en ligne"
+]
+},
+{
 "id": "yt--5UbdQKHWDw",
 "titre": "RÉUSSIR L’EXAMEN DE FRANÇAIS DU MINISTÈRE⚜️",
 "url": "https://www.youtube.com/watch?v=-5UbdQKHWDw",
