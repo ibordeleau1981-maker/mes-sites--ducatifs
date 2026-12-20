@@ -4733,8 +4733,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Démarche scientifique",
-"sous": "Expériences"
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -6411,8 +6411,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Démarche scientifique",
-"sous": "Expériences"
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -6598,8 +6598,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Démarche scientifique",
-"sous": "Expériences"
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -6646,8 +6646,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Démarche scientifique",
-"sous": "Expériences"
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -6671,6 +6671,11 @@
 "matiere": "Science et technologie",
 "dossier": "Univers matériel",
 "sous": "Électricité"
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -11483,8 +11488,8 @@
 "classements": [
 {
 "matiere": "Science et technologie",
-"dossier": "Démarche scientifique",
-"sous": "Expériences"
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -12342,8 +12347,8 @@
 },
 {
 "matiere": "Science et technologie",
-"dossier": "Démarche scientifique",
-"sous": "Expériences"
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -12371,8 +12376,8 @@
 },
 {
 "matiere": "Science et technologie",
-"dossier": "Démarche scientifique",
-"sous": "Expériences"
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -12400,8 +12405,8 @@
 },
 {
 "matiere": "Science et technologie",
-"dossier": "Démarche scientifique",
-"sous": "Expériences"
+"dossier": "Expériences scientifiques",
+"sous": ""
 }
 ],
 "cycles": [
@@ -29768,6 +29773,11 @@
 {
 "matiere": "Science et technologie",
 "dossier": "Univers vivant",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Expériences scientifiques",
 "sous": ""
 }
 ],
@@ -47358,6 +47368,11 @@
 {
 "matiere": "Science et technologie",
 "dossier": "Univers technologique",
+"sous": ""
+},
+{
+"matiere": "Science et technologie",
+"dossier": "Expériences scientifiques",
 "sous": ""
 }
 ],
